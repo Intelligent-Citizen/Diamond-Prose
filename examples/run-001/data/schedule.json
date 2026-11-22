@@ -1,0 +1,52 @@
+{
+  "stage": "implementation",
+  "project_id": "precisiondata-20261122",
+  "generated_at": "2026-11-22T21:30:00+08:00",
+  "total_weeks": 52,
+  "tasks": [
+    {"task_id": "WBS-001", "action": "制作目标行业 ICP 画像卡片", "arc": "A1 瞄准", "start_week": 1, "end_week": 2, "duration": 2, "owner": "市场分析负责人", "dependencies": [], "deliverable": "ICP画像卡片（PDF，≤3页/行业）"},
+    {"task_id": "WBS-002", "action": "建立目标账户列表", "arc": "A1 瞄准", "start_week": 3, "end_week": 5, "duration": 3, "owner": "市场分析负责人", "dependencies": ["WBS-001"], "deliverable": "CRM账户列表（≥1,000账户）"},
+    {"task_id": "WBS-003", "action": "测算细分市场 TAM/SAM/SOM", "arc": "A1 瞄准", "start_week": 3, "end_week": 3, "duration": 1, "owner": "市场分析负责人", "dependencies": ["WBS-001"], "deliverable": "TAM/SAM/SOM测算报告（Excel）"},
+    {"task_id": "WBS-004", "action": "搭建内容素材库与 RAG 知识库", "arc": "A2 沟通", "start_week": 1, "end_week": 2, "duration": 2, "owner": "内容营销负责人", "dependencies": [], "deliverable": "RAG知识库（含文档准入/版本/审批）"},
+    {"task_id": "WBS-005", "action": "技术内容矩阵运营", "arc": "A2 沟通", "start_week": 3, "end_week": 52, "duration": 50, "owner": "内容营销负责人", "dependencies": ["WBS-004"], "deliverable": "技术内容≥120篇/年"},
+    {"task_id": "WBS-006", "action": "行业白皮书与案例包装", "arc": "A2 沟通", "start_week": 25, "end_week": 32, "duration": 8, "owner": "内容营销负责人", "dependencies": ["WBS-004", "WBS-021"], "deliverable": "白皮书≥3份/年+案例≥2份/年"},
+    {"task_id": "WBS-007", "action": "行业私享会/技术沙龙（4场/年）", "arc": "A3 连接", "start_week": 9, "end_week": 50, "duration": 42, "owner": "活动运营负责人", "dependencies": ["WBS-001", "WBS-006"], "deliverable": "活动≥4场/年，每场线索≥15条"},
+    {"task_id": "WBS-008", "action": "KNIME免费体验课（4期/年）", "arc": "A3 连接", "start_week": 9, "end_week": 50, "duration": 42, "owner": "技术顾问", "dependencies": ["WBS-004"], "deliverable": "体验课≥4期/年，→认证转化率≥20%"},
+    {"task_id": "WBS-009", "action": "搭建线索评分模型", "arc": "A4 分类", "start_week": 6, "end_week": 7, "duration": 2, "owner": "SDR/销售负责人", "dependencies": ["WBS-002"], "deliverable": "CRM线索评分规则上线，误判率<30%"},
+    {"task_id": "WBS-010", "action": "官网智能表单与对话机器人", "arc": "A4 分类", "start_week": 6, "end_week": 8, "duration": 3, "owner": "SDR/销售负责人", "dependencies": ["WBS-004"], "deliverable": "官网智能表单+RAG机器人在线"},
+    {"task_id": "WBS-011", "action": "RFM+CLV客户分层模型", "arc": "R1 分层", "start_week": 10, "end_week": 11, "duration": 2, "owner": "客户成功负责人", "dependencies": ["WBS-009"], "deliverable": "客户分层看板+每层服务套餐清单"},
+    {"task_id": "WBS-012", "action": "NPS调查与行为数据监测", "arc": "R1 分层", "start_week": 12, "end_week": 52, "duration": 41, "owner": "客户成功负责人", "dependencies": ["WBS-011"], "deliverable": "NPS年度报告+月度活跃度简报"},
+    {"task_id": "WBS-013", "action": "企微私域社群运营体系", "arc": "R2 互动", "start_week": 12, "end_week": 52, "duration": 41, "owner": "社群运营", "dependencies": ["WBS-011"], "deliverable": "企微社群≥3个，总成员≥200人"},
+    {"task_id": "WBS-014", "action": "认证培训体系与校友运营", "arc": "R2 互动", "start_week": 13, "end_week": 52, "duration": 40, "owner": "技术顾问（兼讲师）", "dependencies": ["WBS-004", "WBS-008"], "deliverable": "认证培训≥4班/年，累计认证≥60人"},
+    {"task_id": "WBS-015", "action": "三级技术支持分流体系", "arc": "R3 成长", "start_week": 9, "end_week": 52, "duration": 44, "owner": "技术支持（1 FTE）", "dependencies": ["WBS-004"], "deliverable": "三级分流上线，FCR≥75%、首响<2h"},
+    {"task_id": "WBS-016", "action": "客户成功健康度看板", "arc": "R3 成长", "start_week": 24, "end_week": 52, "duration": 29, "owner": "客户成功负责人", "dependencies": ["WBS-011", "WBS-012", "WBS-015"], "deliverable": "客户健康度看板+月度例会纪要"},
+    {"task_id": "WBS-017", "action": "构建流失预测模型", "arc": "R4 预警", "start_week": 14, "end_week": 15, "duration": 2, "owner": "客户成功负责人（兼数据分析）", "dependencies": ["WBS-011", "WBS-012"], "deliverable": "流失预测模型v1，AUC≥0.75"},
+    {"task_id": "WBS-018", "action": "挽留实验与增量检验", "arc": "R4 预警", "start_week": 16, "end_week": 52, "duration": 37, "owner": "客户成功负责人", "dependencies": ["WBS-017"], "deliverable": "挽留实验设计文档+季度效果报告"},
+    {"task_id": "WBS-019", "action": "客户采购阶段判定模型", "arc": "C1 择时", "start_week": 10, "end_week": 52, "duration": 43, "owner": "销售负责人", "dependencies": ["WBS-009"], "deliverable": "CRM阶段字段+各阶段推进动作SOP"},
+    {"task_id": "WBS-020", "action": "POC转化窗口模型", "arc": "C1 择时", "start_week": 11, "end_week": 11, "duration": 1, "owner": "销售负责人", "dependencies": ["WBS-019"], "deliverable": "CRM窗口提醒+POC推进清单SOP"},
+    {"task_id": "WBS-021", "action": "标准化报价模块与定价策略", "arc": "C2 报价", "start_week": 1, "end_week": 2, "duration": 2, "owner": "精铭管理层", "dependencies": [], "deliverable": "标准化报价方案（PDF/官网页面）"},
+    {"task_id": "WBS-022", "action": "折扣管控与Uplift评估", "arc": "C2 报价", "start_week": 24, "end_week": 52, "duration": 29, "owner": "销售负责人", "dependencies": ["WBS-021"], "deliverable": "折扣管控SOP+季度Uplift分析报告"},
+    {"task_id": "WBS-023", "action": "交叉销售推荐引擎雏形", "arc": "C3 搭配", "start_week": 5, "end_week": 5, "duration": 1, "owner": "售前技术顾问", "dependencies": ["WBS-021"], "deliverable": "关联规则分析报告+报价推荐逻辑"},
+    {"task_id": "WBS-024", "action": "A/B测试推荐策略效果", "arc": "C3 搭配", "start_week": 24, "end_week": 52, "duration": 29, "owner": "售前技术顾问", "dependencies": ["WBS-023"], "deliverable": "推荐策略A/B测试报告"},
+    {"task_id": "WBS-025", "action": "端到端转化漏斗监测", "arc": "C4 打磨", "start_week": 12, "end_week": 52, "duration": 41, "owner": "销售负责人", "dependencies": ["WBS-009"], "deliverable": "漏斗转化看板+月度堵点分析报告"},
+    {"task_id": "WBS-026", "action": "弃单归因与流程优化", "arc": "C4 打磨", "start_week": 24, "end_week": 52, "duration": 29, "owner": "销售负责人", "dependencies": ["WBS-025", "WBS-021"], "deliverable": "弃单归因数据库+季度优化建议报告"}
+  ],
+  "milestones": [
+    {"id": "M-01", "week": 2, "name": "基础资产交付", "tasks": ["WBS-001", "WBS-004", "WBS-021"]},
+    {"id": "M-02", "week": 5, "name": "账户列表+TAM完成", "tasks": ["WBS-002", "WBS-003", "WBS-023"]},
+    {"id": "M-03", "week": 8, "name": "Phase1基础建设验收", "tasks": ["WBS-009", "WBS-010"]},
+    {"id": "M-04", "week": 11, "name": "客户分层+POC窗口上线", "tasks": ["WBS-011", "WBS-020"]},
+    {"id": "M-05", "week": 16, "name": "流失预测+Phase2收尾", "tasks": ["WBS-017", "WBS-013", "WBS-014"]},
+    {"id": "M-06", "week": 20, "name": "首季度全通道运营复盘", "tasks": ["WBS-007", "WBS-008", "WBS-005"]},
+    {"id": "M-07", "week": 28, "name": "白皮书+案例完成", "tasks": ["WBS-006"]},
+    {"id": "M-08", "week": 36, "name": "年度中程SMART核查", "tasks": ["all"]},
+    {"id": "M-09", "week": 52, "name": "年度终期复盘", "tasks": ["all"]}
+  ],
+  "critical_paths": [
+    {"id": "CP-1", "description": "账户→线索→转化 数据链", "path": ["WBS-001", "WBS-002", "WBS-009", "WBS-019", "WBS-020", "WBS-025", "WBS-026"], "total_weeks": 29},
+    {"id": "CP-2", "description": "知识库→内容→服务 内容链", "path": ["WBS-004", "WBS-005", "WBS-006", "WBS-010", "WBS-015"], "total_weeks": 32}
+  ],
+  "gaps": [
+    "年度时间表为相对「第 N 週」，实际启动日期需精铭确认后从第 1 週开始计算"
+  ]
+}

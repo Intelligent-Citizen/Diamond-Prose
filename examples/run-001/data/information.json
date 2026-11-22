@@ -1,0 +1,222 @@
+{
+  "stage": "information",
+  "project_id": "precisiondata-20261122",
+  "generated_at": "2026-11-22T20:55:00+08:00",
+  "company": {
+    "name": "精铭科技公司（Precision Data）",
+    "legal_name": "精铭科技公司",
+    "founded": "暂无数据 — 公开信息未披露",
+    "headquarters": "中国",
+    "employee_count": null,
+    "annual_revenue": "暂无数据",
+    "website": "http://www.precisiondata.com.cn",
+    "description": "KNIME HUB 中国区代理，专注低代码数据分析平台的企业级解决方案销售，面向制造、金融、银行、政府等大型企业与机构。官网强调效率、效能、效果三大价值主张，并提供认证培训与行业案例。"
+  },
+  "product": {
+    "name": "KNIME HUB（含 KNIME Analytics Platform + KNIME Business Hub）",
+    "category": "低代码／无代码数据分析平台（Data Science & Analytics Platform）",
+    "description": "KNIME 是源自瑞士的开源低代码数据分析平台，提供可视化拖拽式工作流构建器，集成 300+ 数据连接器，支持 Python/R/JavaScript 扩展。KNIME Analytics Platform 桌面版免费且开源；KNIME Business Hub 为企业级私有化部署方案，支持协作、自动化调度、模型治理与安全合规。精铭科技作为中国区代理负责销售、实施与培训。",
+    "key_features": [
+      "可视化工作流构建器：拖拽节点式操作，无需编写代码",
+      "300+ 原生数据连接器（数据库、云服务、文件格式）",
+      "Python / R / JavaScript 脚本节点集成",
+      "KNIME Business Hub 企业级协作与自动化调度",
+      "ModelOps：自定义模型验证、测试与部署流水线",
+      "治理与安全：SSO、RBAC、审计日志、私有化部署",
+      "K-AI 助手：AI 辅助工作流构建与数据分析",
+      "Data App 与 REST API 部署：将分析结果产品化"
+    ],
+    "pricing_model": "桌面端（KNIME Analytics Platform）永久免费开源；云端协作（Community Hub Pro）$19/月起；企业版（Business Hub）按需报价，AWS Marketplace Standard Edition 约 $7,227/月（仅软件许可，不含基础设施）。精铭科技在中国市场的具体定价策略暂未公开披露。",
+    "competitive_advantages": [
+      "零门槛进入：桌面版永久免费开源，降低客户试用成本",
+      "最完整的分析技术栈：覆盖 ETL、统计、ML、深度学习、文本分析",
+      "开放平台：通过社区扩展快速接入最新技术",
+      "企业级治理：支持从 5 人到 10,000+ 人的规模化部署",
+      "庞大活跃社区：全球数据科学社区共享工作流与节点"
+    ],
+    "limitations": [
+      "单个节点内不支持原生多线程（低于 Alteryx 的并发性能）",
+      "免费版无内置调度功能，自动化需要 Hub 付费订阅",
+      "企业版定价不透明，需联系销售获取报价",
+      "在中国市场品牌知名度极低，缺乏本地化案例积累",
+      "与国产 BI 工具（如帆软、永洪）相比，缺乏针对中国企业的开箱即用模板"
+    ]
+  },
+  "market": {
+    "industry": "企业级数据分析与商业智能（BI & Data Science Platform）",
+    "market_size": "中国低代码/零代码软件市场 2024 年全年 40.3亿 RMB（IDC）；中国 BI 软件市场 2023 年已突破 50亿 RMB（赛迪顾问）。KNIME 所在的数据科学平台细分市场为中高端企业级市场。",
+    "growth_rate": "低代码市场 CAGR 26.4%（IDC 2024-2029）；BI 市场年增长超过 25%（赛迪顾问）；艾瑞预计 2025 年低代码市场达 118.4亿 RMB。",
+    "trends": [
+      "国产替代加速：国产 BI 已占市场份额超过 65%，信创政策推动央企和政府优先采购国产软件",
+      "AI 深度融合：低代码平台加速整合生成式 AI，提供智能开发辅助",
+      "数据安全自主可控：数据安全法、个人信息保护法驱动企业数据本地化与私有化部署",
+      "制造业数字化转型深水区：数据孤岛导致决策延迟（55.6% 制造企业痛点），端到端数据打通需求迫切",
+      "人才缺口：既懂业务又懂数据的复合型人才稀缺，低代码平台降低使用门槛",
+      "从 BI 到 Data Science 升级：企业从报表可视化向预测建模、机器学习进阶"
+    ],
+    "regulations": [
+      "《数据安全法》（2021）：要求重要数据本地化存储与跨境传输安全评估",
+      "《个人信息保护法》（2021）：规范个人信息处理与跨境传输",
+      "信创政策（2020-2027）：央企与政府 IT 系统国产化替代路线图，2027 年前完成关键领域替换",
+      "《“十四五”数字经济发展规划》：推进产业数字化转型，加快数据要素市场化",
+      "地方制造业数字化转型专项行动方案：各省出台补贴与试点政策"
+    ]
+  },
+  "competition": {
+    "direct_competitors": [
+      {
+        "name": "Alteryx",
+        "strengths": ["分析功能更强大（G2 评分 8.8 vs KNIME 8.6）", "更易用（8.7 vs 8.3）", "原生多线程支持，大数据处理更快", "成熟的亚太区销售与服务网络"],
+        "weaknesses": ["年费 $5,000+/用户，价格远高于 KNIME", "非开源，供应商锁定风险", "中国区无直接运营，依赖合作伙伴"]
+      },
+      {
+        "name": "RapidMiner",
+        "strengths": ["与 KNIME 最相似的可视化工作流体验", "完整的 ML 自动化（Auto Model）", "比 KNIME 更友好的新手引导"],
+        "weaknesses": ["大规模数据处理性能不如 KNIME", "AI 辅助功能较晚推出", "中国市场知名度低"]
+      },
+      {
+        "name": "帆软 FineBI",
+        "strengths": ["中国市场占有率连续 8 年第一（IDC）", "超过 2200 万注册用户、180 万注册企业", "界面类似 Office，学习门槛低", "AI 智能图表与自然语言问答", "完善的本地化培训与社区"],
+        "weaknesses": ["偏重 BI 报表与可视化，非完整数据科学平台", "高级分析（ML、统计建模）能力有限", "不支持开源自定义扩展"]
+      },
+      {
+        "name": "永洪 BI",
+        "strengths": ["中国 BI 市场头部厂商", "大数据量处理性能优秀", "政府与金融行业案例丰富"],
+        "weaknesses": ["同样以 BI 为核心，缺少 KNIME 的数据科学深度", "国际化程度有限"]
+      }
+    ],
+    "substitutes": [
+      "Excel + Power Query（中小企业的替代方案）",
+      "Python/R 开源生态（技术团队自建分析栈）",
+      "云原生 BI（如阿里 DataV、腾讯云图）",
+      "Dataiku、DataRobot 等国际数据科学平台",
+      "企业自研数据分析平台（大型制造/金融企业）"
+    ],
+    "competitive_position": "KNIME 在中国市场处于「早期进入者」阶段：品牌知名度接近 0（input.json MET-016），但产品差异化明显——它是少数同时覆盖 BI 可视化与高级数据科学（ML/AI）的开源平台，且企业版支持私有化部署，契合中国信创与数据安全需求。主要威胁来自国产 BI 厂商向数据科学上游延伸，以及 Alteryx 在中国中高端市场的已有客户基础。"
+  },
+  "customers": {
+    "target_segments": [
+      {
+        "name": "制造业",
+        "size": "中国规上工业企业超 40 万家",
+        "needs": ["生产线数据采集与质量分析", "供应链优化与预测", "能耗管理与碳排分析", "设备预测性维护"],
+        "pain_points": ["数据孤岛严重（55.6% 企业面临此问题）", "既懂工艺又懂数据的复合人才短缺", "ERP/MES 系统数据难以打通", "数字化转型 ROI 难以量化"]
+      },
+      {
+        "name": "金融与银行",
+        "size": "中国商业银行 4,000+ 家，保险/证券/基金数千家",
+        "needs": ["风控建模与反欺诈", "客户画像与精准营销", "监管合规报表自动化", "信用评分与贷后监控"],
+        "pain_points": ["数据安全合规要求严格（数据不出行/不跨境）", "遗留系统多、数据整合复杂", "监管报表频次高、格式多变", "对模型可解释性有强制要求"]
+      },
+      {
+        "name": "政府与公共部门",
+        "size": "省/市/县级政府机构数千个",
+        "needs": ["政务数据汇聚与共享", "城市治理数据分析（交通、环境、公共安全）", "宏观经济监测与政策评估", "公共服务效能分析"],
+        "pain_points": ["信创政策要求 2027 年前完成关键系统国产替代", "数据敏感度高，必须本地化/私有化部署", "采购流程长且复杂（招投标、审批多层级）", "部门间数据壁垒、标准不统一"]
+      }
+    ],
+    "buying_process": "大型企业与政府采购通常遵循：需求调研（1-2月）→ 方案评估与 POC（2-3月）→ 招投标/商务谈判（1-2月）→ 签约部署（1月）→ 验收与培训。B2B 软件采购决策涉及 IT 部门、业务部门、采购部门、管理层多层级审批，平均销售周期约 3-6 个月。政府项目需走政府采购流程。",
+    "decision_makers": [
+      "CTO / CIO（技术决策者，关注架构、安全、可扩展性）",
+      "CDO / 数据部门负责人（业务决策者，关注分析能力与 ROI）",
+      "业务部门负责人（最终用户，关注易用性与业务价值）",
+      "采购/招投标部门（流程决策者，关注合规与性价比）"
+    ]
+  },
+  "swot": {
+    "strengths": [
+      "S1: KNIME 桌面版永久免费开源，降低客户准入门槛",
+      "S2: 覆盖完整数据科学栈（ETL → BI → ML → 部署），非单纯 BI 工具",
+      "S3: 支持私有化部署（Business Hub），满足中国数据安全合规要求",
+      "S4: 精铭科技提供本地化培训与认证服务（官网标明的核心业务）",
+      "S5: 全球活跃社区与 300+ 连接器生态"
+    ],
+    "weaknesses": [
+      "W1: 中国品牌知名度为 0%，市场认知需要从零建设",
+      "W2: 年预算仅 20 万 CNY，营销资源严重受限",
+      "W3: 团队仅 5 人，销售与服务容量有限",
+      "W4: 缺乏中国本地化成功案例与行业模板",
+      "W5: 企业版定价不透明，客户预算评估困难"
+    ],
+    "opportunities": [
+      "O1: 信创与国产替代政策为私有化部署的国际开源产品创造窗口期",
+      "O2: 制造业数字化转型深水区，数据分析需求从报表向预测建模升级",
+      "O3: AI 与低代码融合趋势加速市场教育，降低客户认知成本",
+      "O4: 金融行业监管合规自动化需求持续增长（Basel IV、IFRS 17等）",
+      "O5: 中国 BI 市场年增长 > 25%，市场蛋糕仍在扩大"
+    ],
+    "threats": [
+      "T1: 国产 BI 厂商（帆软、永洪）向数据科学上游延伸，挤压 KNIME 差异化空间",
+      "T2: 信创政策可能倾向「完全国产」产品，对国际开源代理模式构成政策风险",
+      "T3: Alteryx 等国际竞品加大中国区投入",
+      "T4: 企业 IT 预算收紧，优先保证核心系统，缩减新工具采购",
+      "T5: 客户流失率 30%（MET-010），客户留存与复购管理挑战大"
+    ],
+    "so_pairings": [
+      {
+        "strength": "S3: 支持私有化部署，满足数据安全合规",
+        "opportunity": "O1: 信创政策为私有化部署国际产品创造窗口期",
+        "action": "以「国际品质 + 中国合规」为定位切入政府与央企信创采购清单"
+      },
+      {
+        "strength": "S2: 完整数据科学栈（BI → ML）",
+        "opportunity": "O2: 制造业数据分析需求从报表向预测升级",
+        "action": "对制造龙头企业推「预测性维护 + 质量分析」POC，展示从 BI 到 ML 的完整升级路径"
+      },
+      {
+        "strength": "S1: 免费开源降低准入门槛",
+        "opportunity": "O5: 市场年增长 > 25%",
+        "action": "通过免费桌面版建立用户基础，以社区内容营销驱动 Hub 付费转化"
+      }
+    ]
+  },
+  "positioning": {
+    "value_proposition": "国际领先的开源数据科学平台，以私有化部署满足中国企业的数据安全与自主可控需求——从报表分析到机器学习，一个平台完成全栈数据价值挖掘。",
+    "brand_pillars": [
+      "自身能力：KNIME 全球领先的开源数据科学平台，完整覆盖 ETL→BI→ML→部署全栈",
+      "市场机会：中国数据分析市场年增长 25%+，信创与国产替代政策创造私有化部署窗口期",
+      "目标客户：制造、金融、政府中大型机构，正在从报表 BI 向预测建模升级"
+    ],
+    "target_customer_statement": "面向中国制造业、金融业与政府部门中大型机构的数据团队：他们有数据分析基础（已用 BI 工具），正在寻求从「看报表」升级到「做预测」的能力，且受制于数据安全合规要求，需要私有化部署的专业数据科学平台。"
+  },
+  "sources": [
+    {"id": "SRC-001", "name": "KNIME 官方 — KNIME Hub 产品页面", "type": "官方产品页", "url": "https://www.knime.com/knime-hub"},
+    {"id": "SRC-002", "name": "KNIME 官方 — Alteryx vs KNIME 对比页面", "type": "官方对比页", "url": "https://www.knime.com/solutions/alteryx-vs-knime"},
+    {"id": "SRC-003", "name": "CheckThat.ai — KNIME Pricing 2026", "type": "第三方定价分析", "url": "https://checkthat.ai/brands/knime/pricing"},
+    {"id": "SRC-004", "name": "7wData — KNIME Analytics Platform 评测", "type": "第三方评测", "url": "https://7wdata.be/tool/knime-analytics-platform/"},
+    {"id": "SRC-005", "name": "G2 — Top 10 KNIME Alternatives & Competitors (2026)", "type": "用户评价平台", "url": "https://www.g2.com/products/knime-analytics-platform/competitors/alternatives"},
+    {"id": "SRC-006", "name": "IDC — 2024下半年中国低代码与零代码软件市场跟踪报告", "type": "行业报告", "url": "https://mfe-prod.idc.com/getdoc.jsp?containerId=prCHC53666825"},
+    {"id": "SRC-007", "name": "帆软 FineBI — 国产BI市场竞争力深度剖析", "type": "行业分析文章", "url": "https://www.finebi.com/blog/article/68c7d99c28946ecca88279bd"},
+    {"id": "SRC-008", "name": "赛迪顾问 — 2023中国商业智能软件市场研究报告", "type": "行业报告", "url": null},
+    {"id": "SRC-009", "name": "艾瑞咨询 — 2025年中国低代码行业研究报告", "type": "行业报告", "url": null},
+    {"id": "SRC-010", "name": "新浪财经 — 制造业数字化转型：痛点与需求并行 (2024.11)", "type": "媒体分析", "url": "https://finance.sina.com.cn/roll/2024-11-13/doc-incvwwiu2461918.shtml"},
+    {"id": "SRC-011", "name": "艾瑞咨询 — 2025年中国制造业数字化转型行业发展研究报告", "type": "行业报告", "url": "https://m.tech.china.com/articles/20250513/202505131671471.html"},
+    {"id": "SRC-012", "name": "知乎 — 2024-2025中国制造业数字化转型", "type": "行业分析", "url": "https://zhuanlan.zhihu.com/p/1898768361871091528"},
+    {"id": "SRC-013", "name": "精铭科技官网 — PrecisionData", "type": "企业官网", "url": "https://www.precisiondata.com.cn/"},
+    {"id": "SRC-014", "name": "CSDN — 2025年低代码平台盘点", "type": "技术社区", "url": "https://blog.csdn.net/weixin_52213728/article/details/147069606"},
+    {"id": "SRC-015", "name": "transformlane — 7 Best Alternatives to KNIME in 2026", "type": "第三方对比", "url": "https://transformlane.com/knime/alternatives"},
+    {"id": "SRC-016", "name": "input.json — 项目输入数据", "type": "上游项目数据", "url": null}
+  ],
+  "conclusions": [
+    {"id": "CLM-001", "statement": "KNIME 是全球领先的开源低代码数据科学平台，覆盖 ETL、BI 可视化、统计建模、机器学习与模型部署全栈能力", "confidence": "high", "status": "verified"},
+    {"id": "CLM-002", "statement": "KNIME 桌面版永久免费开源，企业版 Hub 需付费订阅（Pro $19/月，Business Hub 约 $7,227/月起），价格远低于 Alteryx（$5,000+/用户/年）", "confidence": "high", "status": "verified"},
+    {"id": "CLM-003", "statement": "中国低代码软件市场 2024 年为 40.3亿 RMB，CAGR 26.4%；BI 市场超 50亿 RMB，年增长 > 25%", "confidence": "high", "status": "verified"},
+    {"id": "CLM-004", "statement": "国产 BI 已占中国市场 65% 以上份额，帆软 FineBI 连续 8 年市占率第一。信创政策驱动央企与政府优先考虑国产/可私有化部署产品", "confidence": "high", "status": "verified"},
+    {"id": "CLM-005", "statement": "KNIME 在中国品牌知名度为 0%，处于「早期进入者」阶段。主要竞品为国产 BI（帆软、永洪）+ 国际数据科学平台（Alteryx、RapidMiner）", "confidence": "high", "status": "verified"},
+    {"id": "CLM-006", "statement": "制造业数字化转型最大痛点是数据孤岛（55.6%）与复合人才短缺（73.3% 企业认为产业链需求驱动转型）", "confidence": "high", "status": "verified"},
+    {"id": "CLM-007", "statement": "精铭科技团队 5 人、年营销预算 20 万 CNY、目标年 2 案成交，资源极度受限，需精准聚焦高价值细分市场", "confidence": "high", "status": "verified"},
+    {"id": "CLM-008", "statement": "KNIME 的差异化机会在于「国际品质 + 私有化部署 + 全栈数据科学」定位，避开与国产 BI 在报表层面的正面竞争", "confidence": "medium", "status": "unverified — 需通过 POC 验证市场需求"}
+  ],
+  "gaps": [
+    "精铭科技现有团队能力结构与行业经验 — 属内部信息，公开渠道不可得",
+    "精铭科技在中国市场的具体定价策略（代理加价模式） — 属内部商业信息",
+    "精铭科技现有客户/销售管道 — 属内部信息",
+    "KNIME Business Hub 在中国企业的实际 POC 效果与用户反馈 — 中国区案例空缺",
+    "目标客户（制造/金融/政府）对 KNIME 品类工具的预算额度与采购意愿 — 需通过市场调研验证"
+  ],
+  "missing_fields": [
+    "精铭科技团队能力详情（技术/销售/行业经验分布）",
+    "精铭科技中国市场定价策略",
+    "精铭科技现有客户清单与销售管道"
+  ]
+}

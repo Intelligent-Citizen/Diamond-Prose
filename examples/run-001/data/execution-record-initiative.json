@@ -1,0 +1,35 @@
+{
+  "stage": "initiative",
+  "project_id": "precisiondata-20261122",
+  "run_id": "run-001",
+  "conversation_id": "precisiondata-20261122-run-001",
+  "agent_id": "dm-prose-initiative",
+  "attempt": 1,
+  "max_attempts": 3,
+  "launched_at": "2026-11-23T00:38:00+08:00",
+  "completed_at": "2026-11-23T00:42:00+08:00",
+  "fulfillment": "fulfilled",
+  "stop_policy": "completed",
+  "outputs": [
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/initiative.html",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/handoffs/04-initiative.md",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/data/initiative.json",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/data/wbs.json",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/data/arc-subtasks.json",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/data/tool-recommendations.json"
+  ],
+  "evaluation": { "evaluator_outcome": "approved", "subject_outcome": "fulfilled" },
+  "key_results": {
+    "arc_subtasks": 12,
+    "wbs_work_packages": 26,
+    "tool_candidates": 22
+  },
+  "gaps": [
+    "精銘辦公協作平台未確認",
+    "精銘現有 CRM 及歷史數據",
+    "KNIME 原廠 Hub API 授權",
+    "精銘團隊技能結構",
+    "白皮書與案例需真實 POC 數據",
+    "各客戶段留存率差異為推論"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "stage": "intention",
+  "project_id": "precisiondata-20261122",
+  "run_id": "run-001",
+  "conversation_id": "precisiondata-20261122-run-001",
+  "agent_id": "dm-prose-intention",
+  "attempt": 1,
+  "max_attempts": 3,
+  "launched_at": "2026-11-23T00:33:00+08:00",
+  "completed_at": "2026-11-23T00:37:00+08:00",
+  "fulfillment": "fulfilled",
+  "stop_policy": "completed",
+  "outputs": [
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/intention.html",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/handoffs/03-intention.md",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/data/intention.json",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/data/roi-scenarios.json",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/data/ltv-estimates.json"
+  ],
+  "evaluation": { "evaluator_outcome": "approved", "subject_outcome": "fulfilled" },
+  "key_results": {
+    "roi_scenarios": { "pessimistic": "-52.3%", "baseline": "+87.4%", "optimistic": "+361.6%" },
+    "break_even_baseline": "7 months",
+    "ltv_cac_actual": "1.87:1",
+    "ltv_cac_warning": "below healthy 3:1"
+  },
+  "gaps": [
+    "各客戶段留存率差異為推論",
+    "人力時薪/FTE 投入為推論",
+    "折現率 10%/年為假設",
+    "復購節奏假設每年 1 次",
+    "input.json 3-5案 vs MET-003 2案 不一致"
+  ]
+}

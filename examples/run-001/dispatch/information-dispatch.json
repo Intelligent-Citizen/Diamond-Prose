@@ -1,0 +1,12 @@
+{
+  "stage": "information",
+  "project_id": "precisiondata-20261122",
+  "run_id": "run-001",
+  "conversation_id": "precisiondata-20261122-run-001",
+  "attempt": 2,
+  "max_attempts": 3,
+  "launched_at": "2026-11-22T23:45:00+08:00",
+  "agent_id": "dm-prose-information",
+  "status": "launched",
+  "notes": "Attempt 1 blocked (missing fields ≥ 9). Fixed AGENTS.md: agent now uses web_search to fill gaps before blocking."
+}

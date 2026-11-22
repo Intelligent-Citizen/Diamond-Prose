@@ -1,0 +1,73 @@
+{
+  "stage": "intention",
+  "project_id": "precisiondata-20261122",
+  "generated_at": "2026-11-22T21:15:00+08:00",
+  "roi_formula": "加权 ROI = (可归因增量利润 − 增量成本) ÷ 增量成本",
+  "formula_notes": "统一公式用于所有方向，不因方向换公式。收益端按 LTV 加权（留存概率 + 时间折现）计，成本端按 ABC 全成本（含人力时间）计。",
+  "window": "年度口径：成本为当年 ABC 全投入，收益为当年成交客户的 3 年加权 LTV（含未来复购折现）",
+  "abc_total_cost_cny": 920000,
+  "abc_cost_breakdown": {
+    "out_of_pocket_cny": 200000,
+    "labor_cost_cny": 720000,
+    "labor_hours": 6000,
+    "labor_hourly_rate_cny": 120,
+    "labor_notes": "人力时间按 ABC 必须计入：营销相关投入 3 FTE × 2000h × 120 CNY/h（时薪为推论，相当于年薪约 24 万含社保）"
+  },
+  "roi_scenarios": [
+    {
+      "scenario": "pessimistic",
+      "deals_closed": 1,
+      "revenue_cny": 500000,
+      "gross_profit_year1_cny": 250000,
+      "weighted_ltv_profit_cny": 439000,
+      "cost_cny": 920000,
+      "roi": -0.523,
+      "cash_roi_year1": -0.728,
+      "break_even_months": 24,
+      "break_even_note": "加权口径需 2.1 案回本，超年度目标；现金口径需 3.7 案，首年无法盈亏平衡"
+    },
+    {
+      "scenario": "baseline",
+      "deals_closed": 2,
+      "revenue_cny": 1500000,
+      "gross_profit_year1_cny": 750000,
+      "weighted_ltv_profit_cny": 1724000,
+      "cost_cny": 920000,
+      "roi": 0.874,
+      "cash_roi_year1": -0.185,
+      "break_even_months": 7,
+      "break_even_note": "加权口径需 1.07 案即可回本；现金口径（只看首购毛利）当年仍为 -18.5%，回本依赖复购兑现"
+    },
+    {
+      "scenario": "optimistic",
+      "deals_closed": 3,
+      "revenue_cny": 3000000,
+      "gross_profit_year1_cny": 1500000,
+      "weighted_ltv_profit_cny": 4248000,
+      "cost_cny": 920000,
+      "roi": 3.617,
+      "cash_roi_year1": 0.63,
+      "break_even_months": 3,
+      "break_even_note": "加权口径需 0.65 案回本，首案高毛利即覆盖当年成本"
+    }
+  ],
+  "break_even_by_segment": [
+    {"segment": "制造业", "segment_ltv_cny": 862000, "break_even_deals": 1.07},
+    {"segment": "金融/银行", "segment_ltv_cny": 924000, "break_even_deals": 1.0},
+    {"segment": "政府/公共部门", "segment_ltv_cny": 1062000, "break_even_deals": 0.87}
+  ],
+  "ltv_cac": {
+    "ltv_baseline_cny": 862000,
+    "cac_out_of_pocket_cny": 100000,
+    "cac_abc_full_cny": 460000,
+    "ltv_cac_out_of_pocket": 8.62,
+    "ltv_cac_abc_full": 1.87,
+    "benchmark": "B2B SaaS 健康 LTV:CAC 区间 3:1–5:1，中位数 3.2:1（saashero.net / foundrycro.com / thezulumethod.com，2026）",
+    "note": "仅按媒体费 20 万口径 LTV:CAC=8.6:1 看似健康，但按 ABC 全成本口径（CAC=46 万/客户）仅 1.87:1，低于健康线——这正是「漏算人力」会掩盖的真实效率问题"
+  },
+  "gaps": [
+    "成交案数口径不一致：input.json 目标 3-5 案 vs MET-003 目标 2 案，乐观情景保守按 3 案取值",
+    "人力时薪 120 CNY/h 与 3 FTE 投入为推论，精铭团队能力结构（A4）未验证",
+    "成本假设年度固定（92 万）不随情境缩减，实际悲观情境可能收缩可变支出"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "stage": "master",
+  "project_id": "precisiondata-20261122",
+  "run_id": "run-001",
+  "conversation_id": "precisiondata-20261122-run-001",
+  "agent_id": "dm-prose-master",
+  "attempt": 1,
+  "max_attempts": 3,
+  "launched_at": "2026-11-23T00:46:00+08:00",
+  "completed_at": "2026-11-23T00:50:00+08:00",
+  "fulfillment": "fulfilled",
+  "stop_policy": "completed",
+  "outputs": [
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/master.html",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/master.html",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/handoffs/06-master.md",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/data/dashboard.json",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/data/artifact-manifest.json"
+  ],
+  "evaluation": { "evaluator_outcome": "approved", "subject_outcome": "fulfilled" },
+  "key_results": {
+    "all_stages_fulfilled": true,
+    "total_artifacts": 47,
+    "value_proposition": "国际品质·中国合规·一个平台做到底",
+    "market_stage": "chasm",
+    "roi_baseline": "+87.4%",
+    "ltv_cac": "1.87:1"
+  }
+}

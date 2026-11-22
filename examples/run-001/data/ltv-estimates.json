@@ -1,0 +1,86 @@
+{
+  "stage": "intention",
+  "project_id": "precisiondata-20261122",
+  "generated_at": "2026-11-22T21:15:00+08:00",
+  "model": {
+    "formula": "LTV = Σ_{t=0}^{3} 单案毛利 × 留存率^t × (1+折现率)^(-t)",
+    "definition": "客户生命周期价值 = 首购毛利 + 未来 3 次复购毛利按留存概率与时间折现后加总；t=0 为首购（确定发生，不打折），t=1..3 为 3 次复购（MET-011 复购 3 次）。",
+    "deal_size_range_cny": [500000, 1000000],
+    "avg_deal_cny_baseline": 750000,
+    "gross_margin": 0.5,
+    "gross_margin_source": "MET-001 毛利率 50%",
+    "purchase_events": 4,
+    "repeat_purchases": 3,
+    "period_years": 3,
+    "discount_rate": 0.1,
+    "discount_rate_basis": "假设：中国中小企业资本成本约 10%/年（未取得精铭内部折现率，标注为假设）",
+    "source": "chapter7-method.md §7.4：成本算全，收入打折（留存概率 + 时间折现，避免重复调整）"
+  },
+  "estimates": [
+    {
+      "segment": "制造业",
+      "avg_deal_cny": 750000,
+      "gross_profit_per_deal_cny": 375000,
+      "retention_rate": 0.7,
+      "period_years": 3,
+      "ltv_cny": 862000,
+      "undiscounted_ltv_cny": 1500000,
+      "discounted": true,
+      "basis": "留存率 70% = 1 - 流失率 30%（MET-010，全段基准）；单案毛利 37.5 万 = 中位合同额 75 万 × 50% 毛利（MET-001）"
+    },
+    {
+      "segment": "金融/银行",
+      "avg_deal_cny": 750000,
+      "gross_profit_per_deal_cny": 375000,
+      "retention_rate": 0.75,
+      "period_years": 3,
+      "ltv_cny": 924000,
+      "undiscounted_ltv_cny": 1500000,
+      "discounted": true,
+      "basis": "推論：合规/风控系统粘性高、替换成本大，留存率上调至 75%（无分行业历史数据，仅 MET-010 全段 30% 流失可参照）"
+    },
+    {
+      "segment": "政府/公共部门",
+      "avg_deal_cny": 750000,
+      "gross_profit_per_deal_cny": 375000,
+      "retention_rate": 0.85,
+      "period_years": 3,
+      "ltv_cny": 1062000,
+      "undiscounted_ltv_cny": 1500000,
+      "discounted": true,
+      "basis": "推論：政务项目合约锁定 + 持续运维，留存率上调至 85%（信创窗口期 2027 前，无分行业历史数据）"
+    }
+  ],
+  "scenario_ltv": [
+    {
+      "scenario": "pessimistic",
+      "avg_deal_cny": 500000,
+      "gross_profit_per_deal_cny": 250000,
+      "retention_rate": 0.5,
+      "ltv_cny": 439000,
+      "discounted": true
+    },
+    {
+      "scenario": "baseline",
+      "avg_deal_cny": 750000,
+      "gross_profit_per_deal_cny": 375000,
+      "retention_rate": 0.7,
+      "ltv_cny": 862000,
+      "discounted": true
+    },
+    {
+      "scenario": "optimistic",
+      "avg_deal_cny": 1000000,
+      "gross_profit_per_deal_cny": 500000,
+      "retention_rate": 0.85,
+      "ltv_cny": 1416000,
+      "discounted": true
+    }
+  ],
+  "gaps": [
+    "各客户段留存率（金融 75% / 政府 85%）为推论，上游仅提供全段流失率 MET-010=30%，无分行业历史交易数据",
+    "复购节奏假设为每年 1 次（销售周期 3-6 月 + 年度续费），未验证实际续费周期",
+    "折现率 10%/年 为假设，未取得精铭科技资本成本（WACC）数据",
+    "单案合同额取 50-100 万区间中值 75 万，未区分三行业实际客单价差异"
+  ]
+}

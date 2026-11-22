@@ -1,0 +1,80 @@
+{
+  "stage": "intention",
+  "project_id": "precisiondata-20261122",
+  "generated_at": "2026-11-22T21:15:00+08:00",
+  "ltv_estimates": [
+    {"segment": "制造业", "ltv_cny": 862000, "retention_rate": 0.7, "period_years": 3, "discounted": true},
+    {"segment": "金融/银行", "ltv_cny": 924000, "retention_rate": 0.75, "period_years": 3, "discounted": true},
+    {"segment": "政府/公共部门", "ltv_cny": 1062000, "retention_rate": 0.85, "period_years": 3, "discounted": true}
+  ],
+  "abc_costs": [
+    {"activity": "A·技术内容营销（博客/开源/知乎/CSDN + 白皮书/案例）", "cost_cny": 296000, "includes_labor": true},
+    {"activity": "A·免费版运营 + 官网 SEO", "cost_cny": 82000, "includes_labor": true},
+    {"activity": "R·认证培训运营（场地/材料/讲师）", "cost_cny": 174000, "includes_labor": true},
+    {"activity": "R·客户成功/续费维护", "cost_cny": 36000, "includes_labor": true},
+    {"activity": "C·直销 + POC 演示（差旅/云资源）", "cost_cny": 232000, "includes_labor": true},
+    {"activity": "C·行业会议/私享会（参展/赞助）", "cost_cny": 90000, "includes_labor": true},
+    {"activity": "工具订阅（CRM/营销自动化/设计/社区）", "cost_cny": 10000, "includes_labor": false}
+  ],
+  "abc_total_cost_cny": 920000,
+  "roi_scenarios": [
+    {"scenario": "pessimistic", "revenue_cny": 500000, "cost_cny": 920000, "roi": -0.523, "break_even_months": 24},
+    {"scenario": "baseline", "revenue_cny": 1500000, "cost_cny": 920000, "roi": 0.874, "break_even_months": 7},
+    {"scenario": "optimistic", "revenue_cny": 3000000, "cost_cny": 920000, "roi": 3.617, "break_even_months": 3}
+  ],
+  "smart_goals": [
+    {
+      "goal": "G0 总目标：建立可持续的 ROI 系统——以 3 年加权 LTV 口径，把营销从成本中心转为利润中心",
+      "baseline": "营销仅按媒体费 20 万核算（漏算人力 72 万），无 LTV 口径，ROI 无法反映真实效率",
+      "target": "加权 ROI 基准情景 +87%，LTV:CAC（ABC 全成本口径）≥ 3:1",
+      "deadline": "36 个月",
+      "kpi": "加权 ROI / LTV:CAC"
+    },
+    {
+      "goal": "G1（A 获取）：建立可复利的内容获客引擎",
+      "baseline": "品牌知名度 0%（MET-016），免费版下载与线索均为 0",
+      "target": "触达 500 人（MET-005）、有效线索 200 条（MET-007），单线索成本 ≤ 5,000 CNY（MET-015）",
+      "deadline": "12 个月",
+      "kpi": "触达人数 / 有效线索数 / 单线索成本 CAC"
+    },
+    {
+      "goal": "G2（R 留存）：压降流失、培养复购",
+      "baseline": "客户流失率 30%（MET-010），复购 0 次（无历史交易数据）",
+      "target": "流失率 ≤ 20%、复购 ≥ 3 次（MET-011）、续费率 ≥ 70%",
+      "deadline": "18 个月",
+      "kpi": "流失率 / 复购次数 / 活跃度（Hub 登录与工作流运行频次）"
+    },
+    {
+      "goal": "G3（C 转化）：跨越断层、实现年度成交",
+      "baseline": "成交 0 案、营收 0（MET-016 知名度 0%）",
+      "target": "成交 2 案（MET-003）、营收 50 万（MET-004）、POC→签约转化率 5%（MET-002）",
+      "deadline": "12 个月",
+      "kpi": "成交案数 / 年营收 / POC→签约转化率"
+    }
+  ],
+  "kpi_system": {
+    "process_kpis": [
+      {"name": "技术内容产量", "target": "每周 2-3 篇 → 年 ≥ 120 篇"},
+      {"name": "行业白皮书/案例", "target": "每月 1 份 → 年 ≥ 12 份"},
+      {"name": "认证培训班次", "target": "每季 1-2 班 → 年 4-8 班"},
+      {"name": "行业会议/私享会", "target": "每季 1-2 场 → 年 4-8 场"},
+      {"name": "触达人数", "target": "年 ≥ 500 人（MET-005）"}
+    ],
+    "outcome_kpis": [
+      {"name": "有效线索数", "target": "年 ≥ 200 条（MET-007）"},
+      {"name": "线索→成交转化率", "target": "5%（MET-002）"},
+      {"name": "成交案数", "target": "2 案（MET-003）"},
+      {"name": "年营收", "target": "50 万 CNY（MET-004）"},
+      {"name": "客户流失率", "target": "≤ 20%（基准 30%，MET-010）"},
+      {"name": "复购次数", "target": "≥ 3 次（MET-011）"},
+      {"name": "加权 ROI", "target": "基准情景 +87%"},
+      {"name": "LTV:CAC", "target": "≥ 3:1（ABC 全成本口径，现状 1.87:1）"}
+    ]
+  },
+  "gaps": [
+    "各客户段留存率差异（金融 75% / 政府 85%）为推论，上游仅 MET-010 全段流失率 30%",
+    "人力时薪 120 CNY/h、营销相关投入 3 FTE 为推论，精铭团队能力结构未验证（information gaps A4）",
+    "折现率 10%/年 为假设，未取得精铭资本成本数据",
+    "input.json 成交目标 3-5 案 vs MET-003 目标 2 案不一致，乐观情景保守按 3 案"
+  ]
+}

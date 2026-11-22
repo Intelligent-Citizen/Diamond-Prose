@@ -1,0 +1,248 @@
+{
+  "stage": "implementation",
+  "project_id": "precisiondata-20261122",
+  "generated_at": "2026-11-22T21:30:00+08:00",
+  "method_ref": "《智慧公民》§7.6 — Implementation：产出一张可执行的计划表",
+  "timeline": {
+    "start_week": 1,
+    "total_weeks": 52,
+    "phases": [
+      {"phase": "Phase 1: 基础建设", "weeks": "1-8", "focus": "ICP画像 / RAG知识库 / 标准化报价 / 线索评分 / 智能表单 — 打好获客与定价地基"},
+      {"phase": "Phase 2: 核心搭建", "weeks": "9-20", "focus": "体验课 / 私享会 / 客户分层 / 采购阶段判定 / 企微社群 / 认证培训 — 激活A+R+C通道"},
+      {"phase": "Phase 3: 全面运营", "weeks": "21-36", "focus": "全通道满负荷运转 — 白皮书包装 / 健康度看板 / 折扣管控 / 流失预测 / 挽留实验 / 弃单归因"},
+      {"phase": "Phase 4: 优化收官", "weeks": "37-52", "focus": "年终复盘 / 流程优化 / ROI核算 / 下年度规划"}
+    ],
+    "milestones": [
+      {"id": "M-01", "week": 2, "name": "ICP画像 & RAG知识库 上线", "deliverable": "3行业ICP画像 + 向量知识库"},
+      {"id": "M-02", "week": 5, "name": "目标账户列表完成", "deliverable": "CRM ≥1,000账户"},
+      {"id": "M-03", "week": 8, "name": "线索评分 + 智能表单上线", "deliverable": "CRM自动评分 + 官网RAG机器人"},
+      {"id": "M-04", "week": 11, "name": "客户分层 + POC窗口上线", "deliverable": "RFM看板 + CRM窗口提醒"},
+      {"id": "M-05", "week": 16, "name": "流失预测模型 v1 交付", "deliverable": "流失模型 AUC≥0.75"},
+      {"id": "M-06", "week": 20, "name": "首季度全通道运营复盘", "deliverable": "Q2运营报告"},
+      {"id": "M-07", "week": 28, "name": "白皮书3份 + 案例2份 完成", "deliverable": "行业白皮书+案例包装"},
+      {"id": "M-08", "week": 36, "name": "年度中程评估", "deliverable": "G1/G2/G3达标核查"},
+      {"id": "M-09", "week": 52, "name": "年度终期复盘", "deliverable": "全年ROI核算 + 下年计划"}
+    ]
+  },
+  "tasks": [
+    {"task_id": "WBS-001", "arc": "A1", "owner": "市场分析负责人", "role": "市场分析师", "start_week": 1, "end_week": 2, "duration_weeks": 2, "deliverable": "ICP画像卡片（PDF，≤3页/行业）", "status": "planned"},
+    {"task_id": "WBS-002", "arc": "A1", "owner": "市场分析负责人", "role": "市场分析师", "start_week": 3, "end_week": 5, "duration_weeks": 3, "deliverable": "CRM账户列表（≥1,000账户）", "status": "planned"},
+    {"task_id": "WBS-003", "arc": "A1", "owner": "市场分析负责人", "role": "市场分析师", "start_week": 3, "end_week": 3, "duration_weeks": 1, "deliverable": "TAM/SAM/SOM测算报告（Excel）", "status": "planned"},
+    {"task_id": "WBS-004", "arc": "A2", "owner": "内容营销负责人", "role": "内容营销经理", "start_week": 1, "end_week": 2, "duration_weeks": 2, "deliverable": "RAG知识库（含文档准入/版本/审批机制）", "status": "planned"},
+    {"task_id": "WBS-005", "arc": "A2", "owner": "内容营销负责人", "role": "内容营销经理", "start_week": 3, "end_week": 52, "duration_weeks": 50, "deliverable": "技术内容 ≥120篇/年", "status": "planned"},
+    {"task_id": "WBS-006", "arc": "A2", "owner": "内容营销负责人", "role": "内容营销经理", "start_week": 25, "end_week": 32, "duration_weeks": 8, "deliverable": "白皮书≥3份/年 + 案例≥2份/年", "status": "planned"},
+    {"task_id": "WBS-007", "arc": "A3", "owner": "活动运营负责人", "role": "活动运营", "start_week": 9, "end_week": 50, "duration_weeks": 42, "deliverable": "活动≥4场/年，每场线索≥15条", "status": "planned"},
+    {"task_id": "WBS-008", "arc": "A3", "owner": "技术顾问", "role": "技术顾问", "start_week": 9, "end_week": 50, "duration_weeks": 42, "deliverable": "体验课≥4期/年，→认证转化率≥20%", "status": "planned"},
+    {"task_id": "WBS-009", "arc": "A4", "owner": "销售负责人", "role": "SDR/销售负责人", "start_week": 6, "end_week": 7, "duration_weeks": 2, "deliverable": "CRM线索评分规则上线，误判率<30%", "status": "planned"},
+    {"task_id": "WBS-010", "arc": "A4", "owner": "销售负责人", "role": "SDR/销售负责人", "start_week": 6, "end_week": 8, "duration_weeks": 3, "deliverable": "官网智能表单 + RAG机器人在线", "status": "planned"},
+    {"task_id": "WBS-011", "arc": "R1", "owner": "客户成功负责人", "role": "客户成功经理", "start_week": 10, "end_week": 11, "duration_weeks": 2, "deliverable": "客户分层看板 + 每层服务套餐清单", "status": "planned"},
+    {"task_id": "WBS-012", "arc": "R1", "owner": "客户成功负责人", "role": "客户成功经理", "start_week": 12, "end_week": 52, "duration_weeks": 41, "deliverable": "NPS年度报告 + 月度活跃度简报", "status": "planned"},
+    {"task_id": "WBS-013", "arc": "R2", "owner": "社群运营", "role": "社群运营兼内容", "start_week": 12, "end_week": 52, "duration_weeks": 41, "deliverable": "企微社群≥3个（按行业），总成员≥200人", "status": "planned"},
+    {"task_id": "WBS-014", "arc": "R2", "owner": "技术顾问", "role": "技术顾问（兼讲师）", "start_week": 13, "end_week": 52, "duration_weeks": 40, "deliverable": "认证培训≥4班/年，累计认证≥60人", "status": "planned"},
+    {"task_id": "WBS-015", "arc": "R3", "owner": "技术支持", "role": "技术支持（1 FTE）", "start_week": 9, "end_week": 52, "duration_weeks": 44, "deliverable": "三级分流体系上线，FCR≥75%、首响<2h", "status": "planned"},
+    {"task_id": "WBS-016", "arc": "R3", "owner": "客户成功负责人", "role": "客户成功经理", "start_week": 24, "end_week": 52, "duration_weeks": 29, "deliverable": "客户健康度看板 + 月度例会纪要", "status": "planned"},
+    {"task_id": "WBS-017", "arc": "R4", "owner": "客户成功负责人", "role": "客户成功经理（兼数据分析）", "start_week": 14, "end_week": 15, "duration_weeks": 2, "deliverable": "流失预测模型 v1，AUC≥0.75", "status": "planned"},
+    {"task_id": "WBS-018", "arc": "R4", "owner": "客户成功负责人", "role": "客户成功经理", "start_week": 16, "end_week": 52, "duration_weeks": 37, "deliverable": "挽留实验设计文档 + 季度效果报告", "status": "planned"},
+    {"task_id": "WBS-019", "arc": "C1", "owner": "销售负责人", "role": "销售负责人", "start_week": 10, "end_week": 52, "duration_weeks": 43, "deliverable": "CRM阶段字段上线 + 各阶段推进动作SOP", "status": "planned"},
+    {"task_id": "WBS-020", "arc": "C1", "owner": "销售负责人", "role": "销售负责人", "start_week": 11, "end_week": 11, "duration_weeks": 1, "deliverable": "CRM窗口提醒 + POC推进清单SOP", "status": "planned"},
+    {"task_id": "WBS-021", "arc": "C2", "owner": "精铭管理层", "role": "管理层审批 + 销售执行", "start_week": 1, "end_week": 2, "duration_weeks": 2, "deliverable": "标准化报价方案（PDF/官网页面）", "status": "planned"},
+    {"task_id": "WBS-022", "arc": "C2", "owner": "销售负责人", "role": "销售负责人", "start_week": 24, "end_week": 52, "duration_weeks": 29, "deliverable": "折扣管控SOP + 季度Uplift分析报告", "status": "planned"},
+    {"task_id": "WBS-023", "arc": "C3", "owner": "售前技术顾问", "role": "售前技术顾问", "start_week": 5, "end_week": 5, "duration_weeks": 1, "deliverable": "关联规则分析报告 + 报价推荐逻辑", "status": "planned"},
+    {"task_id": "WBS-024", "arc": "C3", "owner": "售前技术顾问", "role": "售前技术顾问", "start_week": 24, "end_week": 52, "duration_weeks": 29, "deliverable": "推荐策略A/B测试报告", "status": "planned"},
+    {"task_id": "WBS-025", "arc": "C4", "owner": "销售负责人", "role": "销售负责人", "start_week": 12, "end_week": 52, "duration_weeks": 41, "deliverable": "漏斗转化看板 + 月度堵点分析报告", "status": "planned"},
+    {"task_id": "WBS-026", "arc": "C4", "owner": "销售负责人", "role": "销售负责人", "start_week": 24, "end_week": 52, "duration_weeks": 29, "deliverable": "弃单归因数据库 + 季度优化建议报告", "status": "planned"}
+  ],
+  "critical_paths": [
+    {
+      "id": "CP-1",
+      "description": "账户→线索→转化 数据链",
+      "path": ["WBS-001", "WBS-002", "WBS-009", "WBS-019", "WBS-020", "WBS-025", "WBS-026"],
+      "total_weeks": 29
+    },
+    {
+      "id": "CP-2",
+      "description": "知识库→内容→服务 内容链",
+      "path": ["WBS-004", "WBS-005", "WBS-006", "WBS-010", "WBS-015"],
+      "total_weeks": 32
+    }
+  ],
+  "resources": {
+    "labor": [
+      {"role": "市场分析师/内容营销经理", "fte": 1.0, "hours_per_week": 40, "responsibilities": "WBS-001/002/003/004/005/006  — ICP画像+账户列表+TAM测算+RAG知识库+内容矩阵+白皮书包装"},
+      {"role": "SDR/销售负责人", "fte": 1.0, "hours_per_week": 40, "responsibilities": "WBS-009/010/019/020/022/025/026 — 线索评分+智能表单+采购阶段判断+窗口模型+折扣管控+漏斗+弃单归因"},
+      {"role": "技术顾问（兼讲师）", "fte": 1.0, "hours_per_week": 40, "responsibilities": "WBS-008/014/015/023/024 — 体验课+认证培训+三级支持L3+交叉销售引擎+A/B测试"},
+      {"role": "活动运营/社群运营", "fte": 0.5, "hours_per_week": 20, "responsibilities": "WBS-007/013 — 私享会/沙龙策划 + 企微社群运营"},
+      {"role": "客户成功经理", "fte": 1.0, "hours_per_week": 40, "responsibilities": "WBS-011/012/016/017/018 — 客户分层+NPS+健康度看板+流失预测+挽留实验"}
+    ],
+    "budget": [
+      {"item": "人力成本（5人 × 年，含兼职0.5）", "amount_cny": 720000, "source": "intention.json ABC人力成本合计"},
+      {"item": "技术内容营销（博客/白皮书/案例制作）", "amount_cny": 50000, "source": "intention.json A·技术内容营销 296k中工具部分"},
+      {"item": "行业会议/私享会（场地/茶歇 4场）", "amount_cny": 20000, "source": "WBS-007: 5,000 CNY/场 × 4"},
+      {"item": "认证培训运营（场地/材料/证书）", "amount_cny": 30000, "source": "WBS-014: 培训运营"},
+      {"item": "工具订阅（CRM/SCRM/设计/向量数据库）", "amount_cny": 30000, "source": "WBS资源需求汇总"},
+      {"item": "免费版运营 + 官网SEO优化", "amount_cny": 20000, "source": "intention.json A·免费版运营 82k中工具部分"},
+      {"item": "直销POC演示（差旅/云资源）", "amount_cny": 30000, "source": "intention.json C·直销+POC 232k中差旅/云部分"},
+      {"item": "客户成功/续费维护", "amount_cny": 10000, "source": "intention.json R·客户成功 36k中工具部分"}
+    ],
+    "budget_total_cny": 920000,
+    "tools": [
+      "CRM系统 — 纷享销客/销售易/HubSpot（选一）",
+      "RAG知识库 + 向量数据库 — Dify/FastGPT + Milvus/阿里云ElasticSearch",
+      "企业微信（WeCom）+ SCRM — 微伴助手/尘锋",
+      "BI工具 — KNIME自身 + 帆软FineBI/Tableau",
+      "AIGC工具 — 通义千问/DeepSeek/Kimi",
+      "工单系统 — 纷享销客服务云/Zendesk/飞书服务台",
+      "问卷工具 — 问卷星/Typeform",
+      "企业信息查询 — 天眼查/企查查",
+      "LinkedIn Sales Navigator（海外账户发现）",
+      "GEO优化 — Writesonic/Anyword",
+      "ASR转写 — 飞书妙记/通义听悟",
+      "设计排版 — Canva/稿定设计",
+      "A/B实验框架 — CRM自定义字段 + Python/R",
+      "向量数据库 — Milvus/Pinecone/阿里云ElasticSearch"
+    ],
+    "authorizations": [
+      "精铭管理层：标准化报价方案审批（WBS-021）",
+      "KNIME原厂：Hub管理后台活跃度数据API授权（WBS-012/016）",
+      "KNIME原厂：中国区代理商本地化培训授权条款确认（WBS-014）",
+      "精铭IT：企业微信认证 + CRM系统选型与部署权限",
+      "法务/合规：客户数据隐私保护方案审批（个人信息保护法合规）",
+      "精铭管理层：年度预算20万CNY + 额外人工预算批复",
+      "目标行业企业：POC试点客户合作协议签署"
+    ]
+  },
+  "checkpoints": [
+    {"id": "CKP-001", "week": 2, "arc": "A1/A2/C2", "description": "ICP画像卡片、RAG知识库、标准化报价方案三项基础资产交付，管理层签字确认", "criteria": "3行业ICP画像完成 + RAG入库≥50份文档 + 基础包/专业包/全栈包三档报价方案PDF", "status": "pending"},
+    {"id": "CKP-002", "week": 5, "arc": "A1/A2", "description": "目标账户列表≥1,000账户 + TAM/SAM/SOM报告完成；技术内容矩阵启动首月产出≥8篇", "criteria": "CRM中可查询的账户列表≥1,000 + TAM测算Excel含三行业三层数据 + 内容库≥8篇", "status": "pending"},
+    {"id": "CKP-003", "week": 8, "arc": "A4", "description": "CRM线索评分模型上线 + 官网智能表单&RAG机器人在线 — Phase 1 基础建设验收", "criteria": "CRM评分规则误判率<30%（内部测试） + 官网智能表单可接收线索 + RAG机器人可应答≥50条FAQ", "status": "pending"},
+    {"id": "CKP-004", "week": 12, "arc": "A3/R1/C1", "description": "首场体验课/私享会策划启动 + 客户分层模型上线 + CRM采购阶段字段可用 — Phase 2 中期检查", "criteria": "体验课#1排期确认 + 私享会#1邀约启动 + RFM分层看板上线 + CRM阶段字段配置完成", "status": "pending"},
+    {"id": "CKP-005", "week": 16, "arc": "R1/R2/R4", "description": "企微社群上线≥1个 + 认证培训首班招生 + 流失预测模型v1交付 — Phase 2 收尾", "criteria": "≥1个企微社群≥30人 + 认证培训#1 ≥10人报名 + 流失模型AUC≥0.75（回测） + 首次NPS调查发出", "status": "pending"},
+    {"id": "CKP-006", "week": 20, "arc": "ALL", "description": "首季度全通道运营复盘（Q1 = Wk1-20对应Phase1+2结束）— 所有ARC通道至少运作一轮", "criteria": "≥1场私享会完成 / ≥1期体验课完成 / ≥30篇技术内容 / ≥1班认证培训 / ≥1次NPS调查 / 首份季度Uplift与弃单报告", "status": "pending"},
+    {"id": "CKP-007", "week": 28, "arc": "A2/C2/C4", "description": "三份行业白皮书 + 两份POC案例包装完成；折扣效果首次Uplift分析", "criteria": "制造/金融/政府白皮书各1份 + POC案例≥2份 + 首份Uplift报告 + 弃单归因≥5条", "status": "pending"},
+    {"id": "CKP-008", "week": 36, "arc": "ALL", "description": "年度中程SMART目标达标核查（G1/G2/G3进度 vs 目标值）— 决定下半年是否需战略调整", "criteria": "触达人数进度 ≥ 250 / 有效线索进度 ≥ 100 / 成交案进度 ≥ 1 / 流失率趋势下降 / 认证培训累计≥2班", "status": "pending"},
+    {"id": "CKP-009", "week": 44, "arc": "R/C", "description": "挽留实验首轮增量检验结果 + 推荐策略A/B测试结论 — 决定R4/C3策略是否固化为SOP", "criteria": "挽留组续费率vs对照组有正增量 + 推荐搭载率提升≥5% + 健康度红灯客户≤20%", "status": "pending"},
+    {"id": "CKP-010", "week": 52, "arc": "ALL", "description": "年度终期复盘：全年ROI核算、G1/G2/G3达成度、下年度规划建议", "criteria": "加权ROI ≥ 基准 +87% / LTV:CAC ≥ 3:1 / 成交≥2案 / 流失率≤20% / 复购≥3次", "status": "pending"}
+  ],
+  "consistency_check": {
+    "wbs_coverage_pct": 100,
+    "all_26_tasks_mapped": true,
+    "budget_total_cny": 920000,
+    "budget_aligned_with_intention": true,
+    "budget_aligned_with_input": true,
+    "input_annual_budget_cny": 200000,
+    "abc_total_with_labor_cny": 920000,
+    "budget_note": "input.json 年度预算 20 万为纯营销费用（不含人力）；ABC 全成本 92 万含人力成本。实施预算采用 ABC 全成本口径，与 intention.json ROI 计算基准一致。",
+    "labor_count": 5,
+    "labor_aligned_with_input": true,
+    "resource_issues": [
+      "精铭现有办公协作平台未确认（飞书/企微/钉钉）— 影响 WBS-013 企微社群运营启动方式",
+      "精铭现有 CRM 系统与历史数据未提供 — 影响 WBS-009 线索评分模型初始权重",
+      "KNIME 原厂 Hub 管理后台 API 授权条款未确认 — 影响 WBS-012/016 活跃度数据源",
+      "白皮书/案例需真实 POC 数据支撑 — 若无 POC 则 WBS-006 案例包装缺论据",
+      "精铭团队技能结构（技术顾问/销售/内容人员具体配置）未验证 — 影响 role 分配准确性"
+    ],
+    "no_extra_tasks_outside_wbs": true,
+    "all_status_pending_or_planned": true,
+    "gantt_has_dependency_arrows": true
+  },
+  "risks": [
+    {
+      "rank": 1,
+      "category": "品牌认知",
+      "description": "品牌知名度0%，内容营销拉新效率不达预期 — 触达500人/线索200条目标在12个月内完不成",
+      "probability": "high",
+      "impact": "G1目标无法达成，CAC超预算，获取通道打不开导致C转化无管线来源",
+      "mitigation": "（1）前4周集中投放知乎/CSDN高流量关键词做「KNIME vs FineBI」「免费数据科学平台」等对比内容，用A/B测试快速找到最高转化主题；（2）若第8周线索量低于50条（目标的25%），启动「合作伙伴换量」方案——与帆软/阿里云等非直接竞品互换白皮书下载入口；（3）动用LinkedIn Sales Navigator做定向outreach，补足内容拉新的缺口。",
+      "sources": ["MET-016 品牌知名度=0%", "MET-005 触达500人", "MET-007 线索200条"]
+    },
+    {
+      "rank": 2,
+      "category": "政策合规",
+      "description": "信创政策倾向「完全国产」产品，对「国际开源+私有化」代理模式的政策准入收紧",
+      "probability": "medium",
+      "impact": "政府/央企市场完全关闭，失去最高LTV客户段（政府106.2万/客户），T2威胁实质化",
+      "mitigation": "（1）第1-4周内完成≥2次政府/央企采购/信息化负责人访谈，确认当前准入口径与趋势判断（对应QBQ-4第一条验证）；（2）若准入口径有收紧信号，将资源立即从政府转向金融+制造，不押注单一客户段；（3）在定位文案中强调「私有化可部署 + 开源可控」而非「国际品牌」，降低政策敏感度。",
+      "sources": ["insights.json QBQ-4", "SWOT T2", "intention.json 政府LTV=1,062,000"]
+    },
+    {
+      "rank": 3,
+      "category": "案例缺失",
+      "description": "中国本地化POC案例为零 — 白皮书/案例包装（WBS-006）和交叉销售推荐（WBS-023）缺乏可信论据",
+      "probability": "high",
+      "impact": "市场断层无法跨越：无案例=无信任=客户拒绝进入POC=永远卡在追鲜阶段。断层阶段的核心交付物（可信案例）无法产出。",
+      "mitigation": "（1）第9-16周集中资源拿下1-2个「种子客户POC」——优先金融/制造中已有私下关系的企业，提供试点价/限时免费授权换取合作意愿和案例发布权；（2）若第16周仍无POC启动，先用KNIME全球案例汉化版做替代内容（标注来源），同时降低白皮书目标从「中国案例」调整为「全球案例+中国场景适配分析」；（3）将「POC启动数」设为第16周CKP-005的硬指标，未达成立即升级至管理层。",
+      "sources": ["WBS-006 依赖 WBS-021（报价）+ 真实POC数据", "insights.json market_stage=chasm", "SWOT W4"]
+    },
+    {
+      "rank": 4,
+      "category": "资源约束",
+      "description": "5人团队+20万年预算（纯营销费）严重限制并行任务数量 — 26个WBS工作包存在资源争用",
+      "probability": "high",
+      "impact": "关键路径任务因人力不足延期，或「摊大饼」导致每个通道都做但每个都不精。技术顾问角色同时承担WBS-008/014/015/023/024多项一线任务，易成为瓶颈。",
+      "mitigation": "（1）严格按关键路径优先级分配资源：CP-1（账户→线索→转化）优先于 CP-2（知识库→内容→服务），冲突时CP-1先排；（2）Phase 1（Wk1-8）只做基础设施（ICP/知识库/报价/线索评分），不启动活动（WBS-007/008）避免资源稀释；（3）每个季度初重排资源负荷，技术顾问≥60%时间冲突时，启动外部培训讲师外包或暂停交叉销售推荐（WBS-024）。（4）每季度向管理层报告资源利用率与瓶颈岗位。",
+      "sources": ["input.json MET-009 团队5人", "MET-014 营销费用占比5%", "WBS resource_summary.estimated_total_labor"]
+    },
+    {
+      "rank": 5,
+      "category": "销售周期",
+      "description": "销售周期长（政府9月/制造6月/金融5月）+ 采购流程多层审批 — 12个月内未必能完成完整销售周期",
+      "probability": "medium",
+      "impact": "年度成交2案目标（MET-003）无法达成，营收50万（MET-004）落空，ROI基准情景无法实现。G3失败导致整个加权ROI模型崩塌。",
+      "mitigation": "（1）优先推进金融（5月周期）和制造（6月周期）的POC→签约，政府客户（9月周期）作为中长期管道经营而非年度强行关单；（2）第20周前若POC→商务谈判转化率低于目标，启动「缩短POC范围」方案——从全功能POC缩至单一最高价值场景（如仅做预测性维护而非全栈）加速周期；（3）C4弃单归因机制（WBS-026）从第12周开始运行，确保每个未成交POC都有归因记录，不重复犯相同错误。",
+      "sources": ["arc-subtasks.json ARC-C1 行业采购周期（制造6月/金融5月/政府9月）", "MET-003 年成交2案", "MET-006 销售周期3月"]
+    }
+  ],
+  "kpi_tracking": {
+    "process_kpis": [
+      {"name": "技术内容产量", "target": "每周≥2篇 → 年≥120篇", "measurement": "内容管理系统（CMS）周报", "frequency": "weekly"},
+      {"name": "白皮书/行业案例产出", "target": "每季≥1份白皮书，年≥3份 + ≥2案例", "measurement": "内容资产目录", "frequency": "quarterly"},
+      {"name": "行业私享会/沙龙执行", "target": "每季≥1场 → 年≥4场", "measurement": "活动登记系统 + CRM", "frequency": "quarterly"},
+      {"name": "认证培训班次", "target": "每季≥1班 → 年≥4班", "measurement": "培训报名系统", "frequency": "quarterly"},
+      {"name": "企微社群活跃度", "target": "月消息量/回复率上升趋势", "measurement": "SCRM后台", "frequency": "monthly"},
+      {"name": "工单FCR（一次解决率）", "target": "≥75%", "measurement": "工单系统", "frequency": "monthly"},
+      {"name": "NPS调查覆盖", "target": "覆盖100%签约客户", "measurement": "问卷星/Typeform", "frequency": "annual/mid-year"}
+    ],
+    "outcome_kpis": [
+      {"name": "触达人数", "target": "年 ≥500人（MET-005）", "measurement": "GA4/百度统计 + 活动签到", "frequency": "monthly"},
+      {"name": "有效线索数", "target": "年 ≥200条（MET-007）", "measurement": "CRM MQL计数", "frequency": "monthly"},
+      {"name": "单线索成本CAC", "target": "≤5,000 CNY（MET-015）", "measurement": "营销总费用÷有效线索数", "frequency": "quarterly"},
+      {"name": "客户流失率", "target": "≤20%（基准30%，MET-010）", "measurement": "续费签约到期率", "frequency": "quarterly"},
+      {"name": "复购/续费次数", "target": "≥3次（MET-011）", "measurement": "CRM合同记录", "frequency": "annual"},
+      {"name": "POC→签约转化率", "target": "5%（MET-002）", "measurement": "CRM分段转化", "frequency": "quarterly"},
+      {"name": "成交案数", "target": "2案（MET-003）", "measurement": "CRM签约记录", "frequency": "annual"},
+      {"name": "年营收", "target": "50万CNY（MET-004）", "measurement": "财务系统/CRM", "frequency": "annual"},
+      {"name": "加权ROI", "target": "基准情景+87%", "measurement": "收入÷ABC全成本", "frequency": "annual"}
+    ]
+  },
+  "cross_references": {
+    "wbs_to_arc": {
+      "A1瞄準": ["WBS-001", "WBS-002", "WBS-003"],
+      "A2溝通": ["WBS-004", "WBS-005", "WBS-006"],
+      "A3連接": ["WBS-007", "WBS-008"],
+      "A4分類": ["WBS-009", "WBS-010"],
+      "R1分層": ["WBS-011", "WBS-012"],
+      "R2互動": ["WBS-013", "WBS-014"],
+      "R3成長": ["WBS-015", "WBS-016"],
+      "R4預警": ["WBS-017", "WBS-018"],
+      "C1擇時": ["WBS-019", "WBS-020"],
+      "C2報價": ["WBS-021", "WBS-022"],
+      "C3搭配": ["WBS-023", "WBS-024"],
+      "C4打磨": ["WBS-025", "WBS-026"]
+    },
+    "task_to_smart_goal": {
+      "G1-获取": ["WBS-001", "WBS-002", "WBS-003", "WBS-004", "WBS-005", "WBS-006", "WBS-007", "WBS-008", "WBS-009", "WBS-010"],
+      "G2-留存": ["WBS-011", "WBS-012", "WBS-013", "WBS-014", "WBS-015", "WBS-016", "WBS-017", "WBS-018"],
+      "G3-转化": ["WBS-019", "WBS-020", "WBS-021", "WBS-022", "WBS-023", "WBS-024", "WBS-025", "WBS-026"]
+    }
+  },
+  "gaps": [
+    "精铭现有办公协作平台未确认（飞书/企微/钉钉）— 影响 WBS-013 企微社群运营；若用飞书则需API适配",
+    "精铭现有 CRM 系统与历史数据未提供 — 影响 WBS-009 线索评分模型初始权重与训练数据",
+    "KNIME 原厂对代理商使用 Hub 管理后台数据 API 的授权条款 — 影响 WBS-012/016 活跃度监测数据源",
+    "精铭团队技能结构（技术顾问/销售/内容人员具体配置）— 影响 WBS 各节点的 owner 分配准确性",
+    "白皮书/行业案例需要真实 POC 数据支撑（info gaps「缺本地案例」仍存在）— 若无 POC 则 WBS-006 案例包装缺论据",
+    "input.json 成交目标 3-5 案 vs MET-003 目标 2 案不一致 — 本计划以 MET-003 的 2 案为年度底线，3-5 案设为 stretch goal",
+    "精铭中国市场定价策略（代理加价模式）未披露 — WBS-021 报价模块的利润空间基于假设",
+    "年度时间表为相对「第 N 週」，实际启动日期需精铭确认后从第 1 週开始计算"
+  ]
+}

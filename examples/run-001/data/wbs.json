@@ -1,0 +1,530 @@
+{
+  "stage": "initiative",
+  "project_id": "precisiondata-20261122",
+  "generated_at": "2026-11-22T21:20:00+08:00",
+  "method_ref": "《智慧公民》§3.3 — WBS 方案树：100% 规则，叶节点满足负责人+产出物+可单独验收",
+  "root": {
+    "node": "精铭科技 KNIME HUB 中国区营销计划",
+    "task_id": "WBS-000",
+    "children": [
+      {
+        "node": "A 获取",
+        "task_id": "WBS-A",
+        "children": [
+          {
+            "node": "A1 瞄准：定目标人群与账户",
+            "task_id": "WBS-A1",
+            "children": [
+              {
+                "task_id": "WBS-001",
+                "parent_subtask": "ARC-A1",
+                "action": "制作目标行业 ICP 画像卡片",
+                "target": "制造/金融/政府三个行业各 1-2 张 ICP 卡片，含：典型客户名称、数据团队规模、当前 BI 工具、升级动机、预算区间、决策链",
+                "message": "面向精铭内部销售与市场团队，作为线索判断的统一参考标准",
+                "cta": "内部培训：全员掌握 ICP 画像，线索评估时有据可依",
+                "resources": [
+                  "LLM（读取 upstream information.json + insights.json 客户段数据）",
+                  "问卷星（对 50 名行业数据从业者做升级意愿调查）",
+                  "1 人 × 2 周"
+                ],
+                "dependencies": [],
+                "deliverable": "ICP 画像卡片（PDF，≤ 3 页/行业）",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-002",
+                "parent_subtask": "ARC-A1",
+                "action": "建立目标账户列表",
+                "target": "制造 500 家 / 金融 300 家 / 政府 200 家可触达账户，含企业名称、IT 负责人 LinkedIn/联系方式、公开招标历史",
+                "message": "输入 CRM 系统，作为 outreach 的基础数据库",
+                "cta": "按账户优先级排序，启动首批 outreach",
+                "resources": [
+                  "企业信息平台（天眼查/企查查）",
+                  "LinkedIn Sales Navigator",
+                  "AI 爬虫（自动抓取年报/招标公告中的 IT 采购信号）",
+                  "1 人 × 3 周"
+                ],
+                "dependencies": ["WBS-001"],
+                "deliverable": "CRM 账户列表（≥ 1,000 账户）",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-003",
+                "parent_subtask": "ARC-A1",
+                "action": "测算细分市场 TAM/SAM/SOM",
+                "target": "输出 TAM（全市场数据科学平台需求）、SAM（信创+私有化可触达部分）、SOM（年度 2-3 案可争取份额）三层数据",
+                "message": "作为营销预算分配的支撑论据（优先政府 > 金融 > 制造）",
+                "cta": "管理层确认资源倾斜方向",
+                "resources": [
+                  "IDC/赛迪/艾瑞行业报告数据（SRC-006/008/009）",
+                  "1 人 × 1 周"
+                ],
+                "dependencies": ["WBS-001"],
+                "deliverable": "TAM/SAM/SOM 测算报告（Excel）",
+                "status": "planned"
+              }
+            ]
+          },
+          {
+            "node": "A2 沟通：内容生产与分发",
+            "task_id": "WBS-A2",
+            "children": [
+              {
+                "task_id": "WBS-004",
+                "parent_subtask": "ARC-A2",
+                "action": "搭建内容素材库与 RAG 知识库",
+                "target": "把品牌故事、KNIME 产品知识、行业报告、客户 FAQ、竞品对比信息存入结构化知识库，供 AIGC 调用",
+                "message": "所有 AI 生成内容必须引用此知识库，确保准确性与一致性",
+                "cta": "内容团队确认知识库准入标准",
+                "resources": [
+                  "向量数据库（如 Milvus / Pinecone / 阿里云 ElasticSearch）",
+                  "精铭官网 + KNIME 官方文档 + 第三方评测",
+                  "0.5 人 × 2 周（建库）+ 持续维护"
+                ],
+                "dependencies": [],
+                "deliverable": "RAG 知识库（含文档准入/版本/审批机制）",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-005",
+                "parent_subtask": "ARC-A2",
+                "action": "技术内容矩阵运营",
+                "target": "知乎/CSDN/开源中国/精铭官网博客每周 2-3 篇 KNIME 工作流教程、行业分析、评测对比",
+                "message": "「国际品质 · 中国合规 · 一个平台做到底」统一声调贯穿全部内容",
+                "cta": "每篇结尾引导免费版下载或白皮书领取",
+                "resources": [
+                  "AIGC（通义千问 / DeepSeek）起草 + 人审校",
+                  "Writesonic/Anyword（GEO 优化）",
+                  "1 人 × 持续（0.5 FTE）"
+                ],
+                "dependencies": ["WBS-004"],
+                "deliverable": "技术内容 ≥ 120 篇/年",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-006",
+                "parent_subtask": "ARC-A2",
+                "action": "行业白皮书与案例包装",
+                "target": "制造/金融/政府各一份行业白皮书（KNIME 行业解决方案）+ 2 个 POC 成功案例",
+                "message": "白皮书讲「怎么做」，案例讲「算得出多少 ROI」，同声不抢话",
+                "cta": "白皮书下载 = 有效线索入口",
+                "resources": [
+                  "AIGC 起草 + 设计排版（Canva/稿定设计）",
+                  "真实 POC 数据（需至少 1 个完成案例）",
+                  "1 人 × 每份 2 周"
+                ],
+                "dependencies": ["WBS-004", "WBS-021"],
+                "deliverable": "白皮书 ≥ 3 份/年 + 案例 ≥ 2 份/年",
+                "status": "planned"
+              }
+            ]
+          },
+          {
+            "node": "A3 连接：线上与线下活动",
+            "task_id": "WBS-A3",
+            "children": [
+              {
+                "task_id": "WBS-007",
+                "parent_subtask": "ARC-A3",
+                "action": "行业私享会 / 技术沙龙策划与执行",
+                "target": "每季度 1 场定向邀约活动（制造/金融/政府轮替），每场邀约 30-50 人、到场 20+ 人",
+                "message": "KNIME POC 案例 + 同行推荐 +「从报表到预测」升级路径",
+                "cta": "会中预约 POC 演示 → 30 天内跟进商机",
+                "resources": [
+                  "场地/茶歇（预算 5,000 CNY/场）",
+                  "ASR 转写工具（飞书妙记/通义听悟）",
+                  "AIGC 生成个性化邀约 + 会后跟进信",
+                  "1 人 × 每场 3 周（策划+执行+跟进）"
+                ],
+                "dependencies": ["WBS-001", "WBS-006"],
+                "deliverable": "活动 ≥ 4 场/年，每场线索 ≥ 15 条",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-008",
+                "parent_subtask": "ARC-A3",
+                "action": "KNIME 免费体验课 / 认证体验日",
+                "target": "每季度 1 期半天线上体验课，教授 1 个完整工作流（如数据清洗 → BI 可视化 → 简单预测），转化参与者为认证培训报名者",
+                "message": "零门槛上手 + 免费 = 建立信心，为正式认证培训铺垫",
+                "cta": "课后 3 天内发送认证培训报名链接 + 早鸟价",
+                "resources": [
+                  "Zoom/腾讯会议 + KNIME Analytics Platform 桌面版",
+                  "1 名技术顾问讲授（2h）+ AIGC 辅助课程材料",
+                  "0.5 人 × 每期 1 周"
+                ],
+                "dependencies": ["WBS-004"],
+                "deliverable": "体验课 ≥ 4 期/年，→认证培训报名转化率 ≥ 20%",
+                "status": "planned"
+              }
+            ]
+          },
+          {
+            "node": "A4 分类：线索资格判定",
+            "task_id": "WBS-A4",
+            "children": [
+              {
+                "task_id": "WBS-009",
+                "parent_subtask": "ARC-A4",
+                "action": "搭建线索评分模型",
+                "target": "CRM 中配 MQL/SQL 自动评分规则：匹配度（行业/规模/技术栈）+ 意向度（下载/参会/官网访问频次/企微互动）→ 总分 → 自动分级",
+                "message": "「销售不再手工筛选名单」是内部效率红线",
+                "cta": "销售团队测试评分模型，反馈误判率 → 迭代权重",
+                "resources": [
+                  "CRM 系统（如纷享销客 / 销售易 / HubSpot）",
+                  "1 人 × 2 周（规则设计 + 系统配置）"
+                ],
+                "dependencies": ["WBS-002"],
+                "deliverable": "CRM 线索评分规则上线，误判率 < 30%",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-010",
+                "parent_subtask": "ARC-A4",
+                "action": "官网/落地页智能表单与对话机器人",
+                "target": "在精铭官网部署对话式表单（LLM 驱动）：先问预算区间、时间表、决策链，再根据回答引导到对应资料；同时部署 RAG 产品问答机器人",
+                "message": "「先帮你了解 KNIME，再请你留下联系方式」——尊重意愿的许可式留资",
+                "cta": "表单提交后自动进入 CRM + 钉钉/企微通知销售",
+                "resources": [
+                  "对话式表单工具（如 Typeform + Webhook / 纷享销客表单）",
+                  "RAG 机器人（基于 Dify / FastGPT / 扣子 Coze 搭建）",
+                  "0.5 人 × 3 周"
+                ],
+                "dependencies": ["WBS-004"],
+                "deliverable": "官网智能表单 + RAG 机器人在线",
+                "status": "planned"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "node": "R 留存",
+        "task_id": "WBS-R",
+        "children": [
+          {
+            "node": "R1 分层：谁值得投入",
+            "task_id": "WBS-R1",
+            "children": [
+              {
+                "task_id": "WBS-011",
+                "parent_subtask": "ARC-R1",
+                "action": "建立 RFM + CLV 客户分层模型",
+                "target": "将已签约客户按 RFM + 行业 LTV 分三层（战略层/成长层/基础层），每层配差异化服务套餐",
+                "message": "「政府的 106.2 万 LTV 值得更多投入」→ 指导资源分配",
+                "cta": "客户成功团队按层制定差异化维护计划",
+                "resources": [
+                  "SQL/BI 工具（KNIME 自身可做 RFM 分析）",
+                  "CLV 模型（intention.json 三段 LTV + 实际续费数据）",
+                  "1 人 × 2 周"
+                ],
+                "dependencies": ["WBS-009"],
+                "deliverable": "客户分层看板 + 每层服务套餐清单",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-012",
+                "parent_subtask": "ARC-R1",
+                "action": "建立 NPS 调查与行为数据监测机制",
+                "target": "年度 NPS 调查覆盖 100% 签约客户 + 月度 Hub 活跃度监测（登录频次/工作流运行次数）",
+                "message": "NPS 不是满意度分数，而是提前 6 个月的流失预警信号",
+                "cta": "每季度向管理层同步各层活跃度趋势与 NPS 变化",
+                "resources": [
+                  "问卷星 / Typeform（NPS 调查）",
+                  "KNIME Hub 管理后台（活跃度数据，需原厂配合）",
+                  "0.25 人 × 持续"
+                ],
+                "dependencies": ["WBS-011"],
+                "deliverable": "NPS 年度报告 + 月度活跃度简报",
+                "status": "planned"
+              }
+            ]
+          },
+          {
+            "node": "R2 互动：互动与信任",
+            "task_id": "WBS-R2",
+            "children": [
+              {
+                "task_id": "WBS-013",
+                "parent_subtask": "ARC-R2",
+                "action": "搭建企微私域社群运营体系",
+                "target": "建立「精铭 KNIME 用户群」（按行业分群），定期推送行业洞察、KNIME 新特性、同行案例；AI 自动应答常见问题",
+                "message": "「这里是你的数据科学同行圈」——不推广告、只推价值",
+                "cta": "群内话题 → 内容团队对口产出 → 认证培训引流",
+                "resources": [
+                  "企业微信（WeCom）+ SCRM 工具（如微伴助手 / 尘锋）",
+                  "RAG 知识库对接群机器人",
+                  "0.5 人 × 持续"
+                ],
+                "dependencies": ["WBS-011"],
+                "deliverable": "企微社群 ≥ 3 个（按行业），总成员 ≥ 200 人",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-014",
+                "parent_subtask": "ARC-R2",
+                "action": "设计认证培训体系与校友运营",
+                "target": "KNIME 认证培训（基础/进阶/行业应用三级），每季 1-2 班，每班 15-20 人；建立「精铭 KNIME 认证校友会」",
+                "message": "学完能拿得出手的认证 = 信任锚点；校友 = 传播者",
+                "cta": "校友推荐新学员 → 双方获折扣 / 优先参会权",
+                "resources": [
+                  "KNIME 原厂培训材料 + 精铭本地化改编",
+                  "场地 / 线上直播 + 证书制作",
+                  "1 名讲师（技术顾问兼）+ 0.25 人运营"
+                ],
+                "dependencies": ["WBS-004", "WBS-008"],
+                "deliverable": "认证培训 ≥ 4 班/年，累计认证 ≥ 60 人",
+                "status": "planned"
+              }
+            ]
+          },
+          {
+            "node": "R3 成长：服务与关怀",
+            "task_id": "WBS-R3",
+            "children": [
+              {
+                "task_id": "WBS-015",
+                "parent_subtask": "ARC-R3",
+                "action": "搭建三级技术支持分流体系",
+                "target": "L1: RAG 知识库自动应答 → L2: AI 起草方案、技术顾问确认 → L3: 复杂问题转高级技术顾问或 KNIME 原厂",
+                "message": "「问题一次解决」比「回复很快但没用」重要 10 倍",
+                "cta": "每月分析工单趋势 → 回流更新 RAG 知识库与 FAQ",
+                "resources": [
+                  "工单系统（如纷享销客服务云 / Zendesk / 飞书服务台）",
+                  "RAG 知识库（同 WBS-004）",
+                  "1 名技术支持（1 FTE）"
+                ],
+                "dependencies": ["WBS-004"],
+                "deliverable": "三级分流体系上线，FCR ≥ 75%、首响 < 2h",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-016",
+                "parent_subtask": "ARC-R3",
+                "action": "建立客户成功健康度看板",
+                "target": "每个签约客户一张健康卡：Hub 活跃度 + 工单趋势 + 培训历史 + 续费窗口 + NPS，按红/黄/绿三色预警",
+                "message": "客户成功 → 续费可预测 → 全年营收可预测",
+                "cta": "每月客户成功例会，对红灯客户制定「45 天挽救计划」",
+                "resources": [
+                  "BI 工具（KNIME + Tableau / 帆软 FineBI）",
+                  "0.25 人 × 持续"
+                ],
+                "dependencies": ["WBS-011", "WBS-012", "WBS-015"],
+                "deliverable": "客户健康度看板 + 月度例会纪要",
+                "status": "planned"
+              }
+            ]
+          },
+          {
+            "node": "R4 预警：流失识别与挽回",
+            "task_id": "WBS-R4",
+            "children": [
+              {
+                "task_id": "WBS-017",
+                "parent_subtask": "ARC-R4",
+                "action": "构建流失预测模型",
+                "target": "以 Hub 活跃度/工单频次/上次培训距今天数/续费窗口为特征，用 XGBoost 或逻辑回归预测 3 个月内流失概率，输出「高流失风险名单」",
+                "message": "每月更新，提交客户成功经理",
+                "cta": "高流失风险客户 → 启动「挽留套餐」（专属技术回访 + 培训邀请 + 续费优惠方案）",
+                "resources": [
+                  "Python（scikit-learn / XGBoost）+ KNIME 自身也可以做",
+                  "0.5 人 × 2 周（建模）+ 持续维护"
+                ],
+                "dependencies": ["WBS-011", "WBS-012"],
+                "deliverable": "流失预测模型 v1，AUC ≥ 0.75；月度高风险名单",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-018",
+                "parent_subtask": "ARC-R4",
+                "action": "设计挽留实验与增量检验",
+                "target": "对高风险名单进行随机分组：实验组（启动挽留套餐）vs 对照组（常规维护），比较 90 天续费差异",
+                "message": "「挽回的 ROI 是否为正」是唯一的衡量标准",
+                "cta": "季度复盘，优胜策略固化为 SOP",
+                "resources": [
+                  "CRM + A/B 实验框架（随机分组逻辑）",
+                  "0.25 人 × 季度"
+                ],
+                "dependencies": ["WBS-017"],
+                "deliverable": "挽留实验设计文档 + 季度效果报告",
+                "status": "planned"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "node": "C 转化",
+        "task_id": "WBS-C",
+        "children": [
+          {
+            "node": "C1 择时：该不该现在推",
+            "task_id": "WBS-C1",
+            "children": [
+              {
+                "task_id": "WBS-019",
+                "parent_subtask": "ARC-C1",
+                "action": "建立客户采购阶段判定模型",
+                "target": "将 CRM 中每个 SQL 客户标注当前阶段：调研期/预算期/选型期/决策期，基于最近交互内容由 LLM 辅助打标签",
+                "message": "不同阶段配不同推进动作：调研→寄白皮书，预算→约演示，选型→报价，决策→催单",
+                "cta": "每周销售例会按阶段排序优先级，只推「选型期/决策期」客户",
+                "resources": [
+                  "LLM（分析 CRM 邮件往来与会议纪要）",
+                  "CRM 自定义字段 + 销售纪律",
+                  "0.25 人 × 持续"
+                ],
+                "dependencies": ["WBS-009"],
+                "deliverable": "CRM 阶段字段上线 + 各阶段推进动作 SOP",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-020",
+                "parent_subtask": "ARC-C1",
+                "action": "建立 POC 转化窗口模型",
+                "target": "定义「POC 结束后 30 天」为黄金转化窗口，设置 CRM 自动提醒 + 标准化推进清单（发送 POC 结案报告/ROI 测算/客户案例/报价方案）",
+                "message": "「POC 结束不跟进 = 白做」是销售铁律",
+                "cta": "CRM 自动任务触发 + 销售主管审核逾期未推进的 POC",
+                "resources": [
+                  "CRM 自动化工作流（纷享销客/HubSpot 均可）",
+                  "0.25 人 × 配置 1 周"
+                ],
+                "dependencies": ["WBS-019"],
+                "deliverable": "CRM 窗口提醒 + POC 推进清单 SOP",
+                "status": "planned"
+              }
+            ]
+          },
+          {
+            "node": "C2 报价：给谁、给多少",
+            "task_id": "WBS-C2",
+            "children": [
+              {
+                "task_id": "WBS-021",
+                "parent_subtask": "ARC-C2",
+                "action": "制定标准化报价模块与定价策略",
+                "target": "输出三个报价包——基础包（KNIME Hub 许可）、专业包（+ 认证培训）、全栈包（+ 行业模板 + 定制实施）——每个模块有单价与折扣上限，客户可自选组合",
+                "message": "「透明定价 → 客户可以自己评估预算」解决 W5 痛点",
+                "cta": "官网报价页面上线（注明「联系销售获取专属方案」）",
+                "resources": [
+                  "KNIME 原厂批发价（需精铭提供）",
+                  "竞品定价参考（Alteryx ~$5,000/用户/年; FineBI 本地报价）",
+                  "精铭管理层审批，1 人 × 2 周"
+                ],
+                "dependencies": [],
+                "deliverable": "标准化报价方案（PDF/官网页面）",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-022",
+                "parent_subtask": "ARC-C2",
+                "action": "建立折扣管控与 Uplift 评估",
+                "target": "CRM 中记录每单折扣金额与折扣理由；季度分析「折扣是否带来增量」（用 Uplift 模型或简化对照：同行业同规模客户，有折扣 vs 无折扣的签约率差异）",
+                "message": "「别把折扣花在即使没折扣也会买的客户身上」",
+                "cta": "每季度向管理层提交折扣效果报告 → 调整折扣策略",
+                "resources": [
+                  "CRM 折扣字段 + Excel/Python 分析",
+                  "0.25 人 × 季度"
+                ],
+                "dependencies": ["WBS-021"],
+                "deliverable": "折扣管控 SOP + 季度 Uplift 分析报告",
+                "status": "planned"
+              }
+            ]
+          },
+          {
+            "node": "C3 搭配：组合与交叉销售",
+            "task_id": "WBS-C3",
+            "children": [
+              {
+                "task_id": "WBS-023",
+                "parent_subtask": "ARC-C3",
+                "action": "设计交叉销售推荐引擎雏形",
+                "target": "基于已签约客户的模块采购数据，用简单关联规则（Apriori）找「买了 A 模块的人也买了 B」，在报价时自动推荐",
+                "message": "「根据与您同行业的 XX 公司的经验，建议搭配认证培训包」——推荐必须有理由",
+                "cta": "售前提案模板中嵌入推荐模块",
+                "resources": [
+                  "Python（mlxtend 库 / KNIME 节点）",
+                  "0.5 人 × 1 周"
+                ],
+                "dependencies": ["WBS-021"],
+                "deliverable": "关联规则分析报告 + 报价推荐逻辑",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-024",
+                "parent_subtask": "ARC-C3",
+                "action": "A/B 测试推荐策略效果",
+                "target": "在报价方案中随机是否展示「行业模板包」推荐，比较搭载率与最终客单价",
+                "message": "用数据验证「推荐真的提客单，且不引发反感」",
+                "cta": "季度推荐效果分析 → 优化推荐逻辑",
+                "resources": [
+                  "CRM 记录推荐展示/未展示 + 采购模块",
+                  "0.25 人 × 季度"
+                ],
+                "dependencies": ["WBS-023"],
+                "deliverable": "推荐策略 A/B 测试报告",
+                "status": "planned"
+              }
+            ]
+          },
+          {
+            "node": "C4 打磨：卡在哪一步",
+            "task_id": "WBS-C4",
+            "children": [
+              {
+                "task_id": "WBS-025",
+                "parent_subtask": "ARC-C4",
+                "action": "建立端到端转化漏斗监测",
+                "target": "从线索到签约分 7 段监测：线索→有效接触→POC→技术评估通过→商务谈判→合同审查→签约。每段标注转化率与「堵点排名」",
+                "message": "不是「为什么没成交」，而是「卡在哪一段」→ 对症下药",
+                "cta": "月度漏斗复盘，堵点 → 专项改进（如 POC 转化低 → 调整 POC 范围或交付质量）",
+                "resources": [
+                  "CRM + BI 工具（帆软 FineBI / Tableau / KNIME 自身）",
+                  "0.25 人 × 持续"
+                ],
+                "dependencies": ["WBS-009"],
+                "deliverable": "漏斗转化看板 + 月度堵点分析报告",
+                "status": "planned"
+              },
+              {
+                "task_id": "WBS-026",
+                "parent_subtask": "ARC-C4",
+                "action": "弃单归因与流程优化",
+                "target": "每个「技术评估通过但商务谈判失败」的弃单填写「弃单原因分类」（价格/功能/竞品/预算周期/决策链变动/其他）；每季度汇总分析 → 提出流程/产品/定价改进建议",
+                "message": "丢单是最好的市场调研——比任何问卷都真实",
+                "cta": "季度弃单分析 → 反馈给报价策略（C2）+ 内容方向（A2）+ 产品方案（R3）",
+                "resources": [
+                  "CRM 弃单字段 + LLM 辅助归类",
+                  "0.25 人 × 季度"
+                ],
+                "dependencies": ["WBS-025", "WBS-021"],
+                "deliverable": "弃单归因数据库 + 季度优化建议报告",
+                "status": "planned"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "dependency_check": {
+    "no_cycles": true,
+    "critical_path": [
+      "WBS-001 → WBS-002 → WBS-009 → WBS-019 → WBS-020 → WBS-025 → WBS-026",
+      "WBS-004 → WBS-005/WBS-006/WBS-010/WBS-015"
+    ],
+    "notes": "WBS 共 26 个工作包，无环依赖。两条关键路径分别对应「账户→线索→转化」的数据链和「知识库→内容→服务」的内容链，二者在 WBS-009（线索评分）与 WBS-025（漏斗监测）处交汇。"
+  },
+  "resource_summary": {
+    "total_work_packages": 26,
+    "estimated_total_labor": "精铭 5 人团队 × 持续运营（具体工时见各 WBS 节点）",
+    "technology_dependencies": [
+      "CRM 系统（纷享销客 / 销售易 / HubSpot，待选定）",
+      "RAG 知识库 + 向量数据库（Dify / FastGPT + Milvus）",
+      "企业微信（WeCom）+ SCRM 工具",
+      "BI 工具（KNIME 自身 + 帆软 FineBI / Tableau）",
+      "AIGC 工具（通义千问 / DeepSeek）",
+      "工单系统（纷享销客服务云 / Zendesk / 飞书服务台）",
+      "问卷工具（问卷星 / Typeform）"
+    ]
+  }
+}

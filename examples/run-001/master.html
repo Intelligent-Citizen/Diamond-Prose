@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Precision Data · KNIME HUB China Marketing — Diamond Dashboard</title>
+<style>
+  :root{--primary:#1a365d;--secondary:#2b6cb0;--accent:#e53e3e;--green:#38a169;--orange:#dd6b20;--bg:#eef2f7;--card:#fff;--border:#e2e8f0;--muted:#718096;--ink:#1a202c}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  header{background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;padding:26px 30px}
+  header h1{font-size:1.4rem;font-weight:800;letter-spacing:.4px}
+  header .sub{opacity:.85;font-size:.9rem;margin-top:5px}
+  header .meta{margin-top:10px;font-size:.78rem;opacity:.72}
+  .wrap{max-width:1180px;margin:0 auto;padding:22px 18px 70px}
+  .layer-tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--secondary);margin:26px 0 12px}
+  .layer-tag .n{display:inline-block;background:var(--primary);color:#fff;border-radius:5px;padding:1px 8px;margin-right:8px}
+  .kpi-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+  @media(max-width:1020px){.kpi-grid{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:640px){.kpi-grid{grid-template-columns:repeat(2,1fr)}}
+  .kpi{background:var(--card);border-radius:12px;padding:16px 14px;box-shadow:0 2px 8px rgba(26,54,93,.10);border:1px solid var(--border)}
+  .kpi .label{font-size:.7rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+  .kpi .val{font-size:1.65rem;font-weight:800;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+  .kpi .note{font-size:.72rem;color:var(--muted)}
+  .g{color:var(--green)} .r{color:var(--accent)} .b{color:var(--secondary)} .o{color:var(--orange)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:820px){.grid2{grid-template-columns:1fr}}
+  .card{background:var(--card);border-radius:12px;padding:18px 20px;box-shadow:0 2px 8px rgba(26,54,93,.08);border:1px solid var(--border);margin-bottom:16px}
+  .chart-title{font-size:.95rem;font-weight:800;color:var(--primary)}
+  .purpose{font-style:italic;font-size:.76rem;color:var(--muted);margin:3px 0 10px}
+  .svg-wrap{width:100%;overflow-x:auto}
+  svg{display:block;width:100%;height:auto}
+  table{width:100%;border-collapse:collapse;font-size:.79rem}
+  th,td{padding:7px 9px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+  th{background:#edf2f7;color:var(--primary);font-weight:800;white-space:nowrap;font-size:.73rem;text-transform:uppercase;letter-spacing:.3px}
+  tbody tr:nth-child(even){background:#f9fbfd}
+  .num{text-align:right;font-variant-numeric:tabular-nums}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.75rem}
+  .pstate{font-size:.68rem;color:var(--muted);font-weight:700}
+  .kv{font-size:.8rem;color:var(--muted)}
+  .timeline{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+  @media(max-width:760px){.timeline{grid-template-columns:repeat(3,1fr)}}
+  .tl{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px 10px;text-align:center;box-shadow:0 2px 6px rgba(26,54,93,.07)}
+  .tl .check{font-size:1.3rem;font-weight:800;color:var(--green)}
+  .tl .st{font-size:.8rem;font-weight:700;color:var(--primary)}
+  .tl .nm{font-size:.66rem;color:var(--muted);margin-top:2px}
+  .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.76rem;color:var(--muted);margin-top:8px}
+  .legend span{display:inline-flex;align-items:center;gap:5px}
+  .dot{width:11px;height:11px;border-radius:3px;display:inline-block}
+  ul{padding-left:20px} li{margin:6px 0;font-size:.85rem}
+  .swot-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+  @media(max-width:640px){.swot-grid{grid-template-columns:1fr}}
+  .swot-q{background:#f7fafc;border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+  .swot-q h4{font-size:.82rem;font-weight:800;margin-bottom:6px;color:var(--primary)}
+  .swot-q ul{padding-left:16px} .swot-q li{font-size:.8rem}
+  footer{text-align:center;color:var(--muted);font-size:.76rem;padding:26px 0 44px}
+  .scroll{overflow-x:auto}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>💎 Precision Data · KNIME HUB China Marketing — Diamond Dashboard</h1>
+  <div class="sub">Master phase (⑥) — extraction layer · verbatim from upstream data/*.json · six stages fulfilled</div>
+  <div class="meta">Project precisiondata-20261122 ｜ Company 精铭科技 (Precision Data) ｜ Product KNIME HUB China reseller ｜ Generated 2026-11-23</div>
+</header>
+
+<div class="wrap">
+
+  <div class="layer-tag"><span class="n">1</span>KPI Overview</div>
+  <div class="kpi-grid"><div class="kpi"><div class="label">Weighted ROI</div><div class="val g">+87.4%</div><div class="note">baseline (2 deals)</div></div>
+<div class="kpi"><div class="label">LTV : CAC</div><div class="val r">1.87:1</div><div class="note">target ≥ 3:1 (ABC)</div></div>
+<div class="kpi"><div class="label">Break-even</div><div class="val b">7 mo</div><div class="note">baseline scenario</div></div>
+<div class="kpi"><div class="label">ABC Full Cost</div><div class="val b">¥920K</div><div class="note">incl. labor ¥720K</div></div>
+<div class="kpi"><div class="label">WBS Packages</div><div class="val o">26</div><div class="note">12 subtasks · no cycle</div></div>
+<div class="kpi"><div class="label">Brand Awareness</div><div class="val r">0%</div><div class="note">new market entry (MET-016)</div></div></div>
+
+  <div class="layer-tag"><span class="n">2</span>KPI Analysis &amp; Charts</div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="chart-title">ROI by Scenario</div>
+      <div class="purpose">Purpose: compare downside vs upside across deal-count scenarios (source: roi-scenarios.json).</div>
+      <div class="svg-wrap"><svg viewBox="0 0 640 220" role="img" aria-label="ROI by scenario"><line x1="300" y1="16" x2="300" y2="190" stroke="#cbd5e0" stroke-width="1.5"/><text x="300" y="206" text-anchor="middle" font-size="11" fill="#718096">0%</text><text x="10" y="47" font-size="12" font-weight="700" fill="#1a365d">Optimistic (3 deals)</text><rect x="300" y="36" width="2" height="26" fill="#38a169" rx="4"/><text x="310" y="54" font-size="12" font-weight="800" fill="#1a365d" text-anchor="start">+361.7%</text><text x="10" y="105" font-size="12" font-weight="700" fill="#1a365d">Baseline (2 deals)</text><rect x="300" y="94" width="0" height="26" fill="#2b6cb0" rx="4"/><text x="308" y="112" font-size="12" font-weight="800" fill="#1a365d" text-anchor="start">+87.4%</text><text x="10" y="163" font-size="12" font-weight="700" fill="#1a365d">Pessimistic (1 deal)</text><rect x="300" y="152" width="0" height="26" fill="#e53e3e" rx="4"/><text x="296" y="170" font-size="12" font-weight="800" fill="#742a2a" text-anchor="end">-52.3%</text></svg></div>
+      <div class="legend">
+        <span><span class="dot" style="background:#38a169"></span> Optimistic</span>
+        <span><span class="dot" style="background:#2b6cb0"></span> Baseline</span>
+        <span><span class="dot" style="background:#e53e3e"></span> Pessimistic</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="chart-title">LTV by Segment (3-yr, discounted)</div>
+      <div class="purpose">Purpose: rank customer segments by lifetime value (source: ltv-estimates.json).</div>
+      <div class="svg-wrap"><svg viewBox="0 0 640 210" role="img" aria-label="LTV by segment"><line x1="180" y1="16" x2="180" y2="180" stroke="#cbd5e0" stroke-width="1"/><text x="180" y="198" text-anchor="middle" font-size="11" fill="#718096">¥0</text><text x="10" y="45" font-size="12" font-weight="700" fill="#1a365d">Government</text><rect x="180" y="34" width="297" height="24" fill="#2b6cb0" rx="4"/><text x="485" y="51" font-size="12" font-weight="800" fill="#1a365d">¥106.2万</text><text x="10" y="103" font-size="12" font-weight="700" fill="#1a365d">Finance / Banking</text><rect x="180" y="92" width="258" height="24" fill="#3182ce" rx="4"/><text x="446" y="109" font-size="12" font-weight="800" fill="#1a365d">¥92.4万</text><text x="10" y="161" font-size="12" font-weight="700" fill="#1a365d">Manufacturing</text><rect x="180" y="150" width="241" height="24" fill="#63b3ed" rx="4"/><text x="429" y="167" font-size="12" font-weight="800" fill="#1a365d">¥86.2万</text></svg></div>
+    </div>
+
+    <div class="card">
+      <div class="chart-title">SWOT Composition</div>
+      <div class="purpose">Purpose: verbatim SWOT items from information.json (5 each) + 3 SO pairings.</div>
+      <div class="svg-wrap"><svg viewBox="0 0 320 240" role="img" aria-label="SWOT donut"><g transform="rotate(-90 160 110)"><circle cx="160" cy="110" r="75" fill="none" stroke="#38a169" stroke-width="42" stroke-dasharray="117.81 471.24" stroke-dashoffset="-0.00"/><circle cx="160" cy="110" r="75" fill="none" stroke="#e53e3e" stroke-width="42" stroke-dasharray="117.81 471.24" stroke-dashoffset="-117.81"/><circle cx="160" cy="110" r="75" fill="none" stroke="#2b6cb0" stroke-width="42" stroke-dasharray="117.81 471.24" stroke-dashoffset="-235.62"/><circle cx="160" cy="110" r="75" fill="none" stroke="#dd6b20" stroke-width="42" stroke-dasharray="117.81 471.24" stroke-dashoffset="-353.43"/></g><text x="160" y="104" text-anchor="middle" font-size="14" font-weight="800" fill="#1a365d">SWOT</text><text x="160" y="123" text-anchor="middle" font-size="11" fill="#718096">5/5/5/5</text></svg></div>
+      <div class="legend">
+        <span><span class="dot" style="background:#38a169"></span> Strengths</span>
+        <span><span class="dot" style="background:#e53e3e"></span> Weaknesses</span>
+        <span><span class="dot" style="background:#2b6cb0"></span> Opportunities</span>
+        <span><span class="dot" style="background:#dd6b20"></span> Threats</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="chart-title">Cost Structure (ABC, full-cost)</div>
+      <div class="purpose">Purpose: labor dominates (¥720K) vs pure media budget ¥200K (source: intention.json).</div>
+      <div class="svg-wrap"><svg viewBox="0 0 640 256" role="img" aria-label="Cost structure"><line x1="220" y1="10" x2="220" y2="244" stroke="#cbd5e0" stroke-width="1"/><text x="6" y="30" font-size="10.5" fill="#1a365d">Tech content</text><rect x="220" y="18" width="207" height="14" fill="#2b6cb0" rx="3"/><text x="433" y="30" font-size="10.5" font-weight="700" fill="#1a365d">¥29.6万</text><text x="6" y="60" font-size="10.5" fill="#1a365d">Free ed. ops</text><rect x="220" y="48" width="57" height="14" fill="#3182ce" rx="3"/><text x="283" y="60" font-size="10.5" font-weight="700" fill="#1a365d">¥8.2万</text><text x="6" y="90" font-size="10.5" fill="#1a365d">Certification</text><rect x="220" y="78" width="122" height="14" fill="#4299e1" rx="3"/><text x="348" y="90" font-size="10.5" font-weight="700" fill="#1a365d">¥17.4万</text><text x="6" y="120" font-size="10.5" fill="#1a365d">Cust. success</text><rect x="220" y="108" width="25" height="14" fill="#63b3ed" rx="3"/><text x="251" y="120" font-size="10.5" font-weight="700" fill="#1a365d">¥3.6万</text><text x="6" y="150" font-size="10.5" fill="#1a365d">Direct + POC</text><rect x="220" y="138" width="162" height="14" fill="#90cdf4" rx="3"/><text x="388" y="150" font-size="10.5" font-weight="700" fill="#1a365d">¥23.2万</text><text x="6" y="180" font-size="10.5" fill="#1a365d">Events</text><rect x="220" y="168" width="63" height="14" fill="#bee3f8" rx="3"/><text x="289" y="180" font-size="10.5" font-weight="700" fill="#1a365d">¥9.0万</text><text x="6" y="210" font-size="10.5" fill="#1a365d">Tool subs</text><rect x="220" y="198" width="7" height="14" fill="#e2e8f0" rx="3"/><text x="233" y="210" font-size="10.5" font-weight="700" fill="#1a365d">¥1.0万</text></svg></div>
+      <div class="legend"><span><span class="dot" style="background:#2b6cb0"></span> Total ¥92万</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="chart-title">SWOT Analysis (verbatim from information.json)</div>
+    <div class="purpose">Purpose: full text of S/W/O/T and SO pairings — no rewriting, extracted as-is.</div>
+    <div class="swot-grid"><div class="swot-q s" style="border-top:3px solid #38a169"><h4>Strengths (S)</h4><ul><li>S1: KNIME 桌面版永久免费开源，降低客户准入门槛</li><li>S2: 覆盖完整数据科学栈（ETL → BI → ML → 部署），非单纯 BI 工具</li><li>S3: 支持私有化部署（Business Hub），满足中国数据安全合规要求</li><li>S4: 精铭科技提供本地化培训与认证服务（官网标明的核心业务）</li><li>S5: 全球活跃社区与 300+ 连接器生态</li></ul></div><div class="swot-q w" style="border-top:3px solid #e53e3e"><h4>Weaknesses (W)</h4><ul><li>W1: 中国品牌知名度为 0%，市场认知需要从零建设</li><li>W2: 年预算仅 20 万 CNY，营销资源严重受限</li><li>W3: 团队仅 5 人，销售与服务容量有限</li><li>W4: 缺乏中国本地化成功案例与行业模板</li><li>W5: 企业版定价不透明，客户预算评估困难</li></ul></div><div class="swot-q o" style="border-top:3px solid #2b6cb0"><h4>Opportunities (O)</h4><ul><li>O1: 信创与国产替代政策为私有化部署的国际开源产品创造窗口期</li><li>O2: 制造业数字化转型深水区，数据分析需求从报表向预测建模升级</li><li>O3: AI 与低代码融合趋势加速市场教育，降低客户认知成本</li><li>O4: 金融行业监管合规自动化需求持续增长（Basel IV、IFRS 17等）</li><li>O5: 中国 BI 市场年增长 &gt; 25%，市场蛋糕仍在扩大</li></ul></div><div class="swot-q t" style="border-top:3px solid #dd6b20"><h4>Threats (T)</h4><ul><li>T1: 国产 BI 厂商（帆软、永洪）向数据科学上游延伸，挤压 KNIME 差异化空间</li><li>T2: 信创政策可能倾向「完全国产」产品，对国际开源代理模式构成政策风险</li><li>T3: Alteryx 等国际竞品加大中国区投入</li><li>T4: 企业 IT 预算收紧，优先保证核心系统，缩减新工具采购</li><li>T5: 客户流失率 30%（MET-010），客户留存与复购管理挑战大</li></ul></div></div><h4 style="margin-top:14px">SO Pairings (so_pairings)</h4><div class="scroll"><table><thead><tr><th>Strength</th><th>Opportunity</th><th>Action</th></tr></thead><tbody><tr><td>S3: 支持私有化部署，满足数据安全合规</td><td>O1: 信创政策为私有化部署国际产品创造窗口期</td><td>以「国际品质 + 中国合规」为定位切入政府与央企信创采购清单</td></tr><tr><td>S2: 完整数据科学栈（BI → ML）</td><td>O2: 制造业数据分析需求从报表向预测升级</td><td>对制造龙头企业推「预测性维护 + 质量分析」POC，展示从 BI 到 ML 的完整升级路径</td></tr><tr><td>S1: 免费开源降低准入门槛</td><td>O5: 市场年增长 &gt; 25%</td><td>通过免费桌面版建立用户基础，以社区内容营销驱动 Hub 付费转化</td></tr></tbody></table></div>
+  </div>
+
+  <div class="card">
+    <div class="chart-title">Market Stage (Moore's Model)</div>
+    <div class="purpose">Purpose: current position — brand awareness 0% → Chasm (source: insights.json).</div>
+    <div class="svg-wrap"><svg viewBox="0 0 900 108" role="img" aria-label="Market stage gauge"><defs><linearGradient id="stg" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#38a169"/><stop offset="20%" stop-color="#e53e3e"/><stop offset="40%" stop-color="#2b6cb0"/><stop offset="60%" stop-color="#3182ce"/><stop offset="80%" stop-color="#63b3ed"/><stop offset="100%" stop-color="#a0aec0"/></linearGradient></defs><rect x="20" y="45" width="860" height="26" rx="13" fill="url(#stg)"/><polygon points="225.0,32 245.0,32 235.0,44" fill="#1a365d"/><text x="235.0" y="24" text-anchor="middle" font-size="12" font-weight="800" fill="#1a365d">◀ Chasm (current)</text><text x="92" y="92" text-anchor="middle" font-size="10.5" fill="#1a365d" font-weight="400">Early Market</text><text x="235" y="92" text-anchor="middle" font-size="10.5" fill="#742a2a" font-weight="700">Chasm</text><text x="378" y="92" text-anchor="middle" font-size="10.5" fill="#1a365d" font-weight="400">Bowling Alley</text><text x="522" y="92" text-anchor="middle" font-size="10.5" fill="#1a365d" font-weight="400">Tornado</text><text x="665" y="92" text-anchor="middle" font-size="10.5" fill="#1a365d" font-weight="400">Main Street</text><text x="808" y="92" text-anchor="middle" font-size="10.5" fill="#1a365d" font-weight="400">Sunset</text></svg></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="chart-title">IMC Matrix (6 touchpoints)</div>
+      <div class="purpose">Purpose: one voice — 国际品质 · 中国合规 · 一个平台做到底（从报表到预测） (source: insights.json imc).</div>
+      <div class="scroll"><table><thead><tr><th>Channel</th><th>Message</th><th>Frequency</th><th>KPI</th></tr></thead><tbody><tr><td>技术内容营销（官网博客/开源社区/知乎/CSDN）</td><td>免费桌面版 + 全栈能力 + 工作流开源分享（获客钩子）</td><td>每周 2-3 篇技术内容</td><td>官网访问量 / 免费版下载量 / 注册量</td></tr><tr><td>行业白皮书 / 深度案例（制造/金融/政府）</td><td>私有化 + 合规 + 「报表→预测」升级路径</td><td>每月 1 份白皮书或案例</td><td>白皮书下载量 / 线索转化率（目标 5%）</td></tr><tr><td>精铭认证培训（本地）</td><td>能力建设 + 品牌信任 + 学员转传播者</td><td>每季度 1-2 班</td><td>培训报名数 / 认证通过率 / 学员转介绍</td></tr><tr><td>行业会议 / 私享会 / 技术沙龙</td><td>POC 案例 + 同行推荐（意见领袖背书）</td><td>每季度 1-2 场</td><td>会议线索数 / 会议→POC 转化率</td></tr><tr><td>直销 + POC 演示（销售一对一）</td><td>试点价值 + 可计算 ROI + 完整方案</td><td>按 3-6 个月销售周期推进</td><td>POC→签约转化率 / 客单价 50-100 万</td></tr><tr><td>免费桌面版 + 开源社群运营</td><td>口碑 + 体验 + 双向反馈闭环</td><td>持续运营</td><td>社群活跃用户数 / 社区工作流分享数</td></tr></tbody></table></div>
+    </div>
+    <div class="card">
+      <div class="chart-title">Competitive Landscape</div>
+      <div class="purpose">Purpose: position vs domestic BI and intl platforms (source: information.json competition).</div>
+      <div class="scroll"><table><thead><tr><th>Competitor</th><th>Strengths</th><th>Weaknesses</th></tr></thead><tbody><tr><td>Alteryx</td><td>分析功能更强大（G2 评分 8.8 vs KNIME 8.6） / 更易用（8.7 vs 8.3） / 原生多线程支持，大数据处理更快 / 成熟的亚太区销售与服务网络</td><td>年费 $5,000+/用户，价格远高于 KNIME / 非开源，供应商锁定风险 / 中国区无直接运营，依赖合作伙伴</td></tr><tr><td>RapidMiner</td><td>与 KNIME 最相似的可视化工作流体验 / 完整的 ML 自动化（Auto Model） / 比 KNIME 更友好的新手引导</td><td>大规模数据处理性能不如 KNIME / AI 辅助功能较晚推出 / 中国市场知名度低</td></tr><tr><td>帆软 FineBI</td><td>中国市场占有率连续 8 年第一（IDC） / 超过 2200 万注册用户、180 万注册企业 / 界面类似 Office，学习门槛低 / AI 智能图表与自然语言问答 / 完善的本地化培训与社区</td><td>偏重 BI 报表与可视化，非完整数据科学平台 / 高级分析（ML、统计建模）能力有限 / 不支持开源自定义扩展</td></tr><tr><td>永洪 BI</td><td>中国 BI 市场头部厂商 / 大数据量处理性能优秀 / 政府与金融行业案例丰富</td><td>同样以 BI 为核心，缺少 KNIME 的数据科学深度 / 国际化程度有限</td></tr></tbody></table></div><p class="kv" style="margin-top:8px">Substitutes: Excel + Power Query（中小企业的替代方案） / Python/R 开源生态（技术团队自建分析栈） / 云原生 BI（如阿里 DataV、腾讯云图） / Dataiku、DataRobot 等国际数据科学平台 / 企业自研数据分析平台（大型制造/金融企业）</p>
+    </div>
+  </div>
+
+  <div class="layer-tag"><span class="n">3</span>Execution Plan &amp; Progress</div>
+
+  <div class="card">
+    <div class="chart-title">Six-Stage Timeline</div>
+    <div class="purpose">Purpose: confirm full pipeline completion — all six phases gated &amp; fulfilled.</div>
+    <div class="timeline"><div class="tl"><div class="check">✅</div><div class="st">Information</div><div class="nm">8 conclusions</div></div><div class="tl"><div class="check">✅</div><div class="st">Insights</div><div class="nm">stage = Chasm</div></div><div class="tl"><div class="check">✅</div><div class="st">Intention</div><div class="nm">ROI +87.4%</div></div><div class="tl"><div class="check">✅</div><div class="st">Initiative</div><div class="nm">12 subtasks</div></div><div class="tl"><div class="check">✅</div><div class="st">Implementation</div><div class="nm">52 weeks</div></div><div class="tl"><div class="check">✅</div><div class="st">Master</div><div class="nm">this dashboard</div></div></div>
+  </div>
+
+  <div class="card">
+    <div class="chart-title">WBS Gantt Chart (26 packages)</div>
+    <div class="purpose">Purpose: start/end week per package, grouped by ARC (A1-A4 / R1-R4 / C1-C4), dependencies as gray lines (source: schedule.json).</div>
+    <div class="svg-wrap"><svg viewBox="0 0 856 694" role="img" aria-label="Gantt chart"><rect x="150" y="34" width="104" height="660" fill="#eef2f7"/><rect x="254" y="34" width="156" height="660" fill="#f7fafc"/><rect x="410" y="34" width="208" height="660" fill="#eef2f7"/><rect x="618" y="34" width="208" height="660" fill="#f7fafc"/><line x1="150" y1="34" x2="150" y2="686" stroke="#dde3ea" stroke-width="1"/><text x="150" y="26" text-anchor="middle" font-size="10" fill="#718096">W0</text><line x1="254" y1="34" x2="254" y2="686" stroke="#dde3ea" stroke-width="1"/><text x="254" y="26" text-anchor="middle" font-size="10" fill="#718096">W8</text><line x1="410" y1="34" x2="410" y2="686" stroke="#dde3ea" stroke-width="1"/><text x="410" y="26" text-anchor="middle" font-size="10" fill="#718096">W20</text><line x1="618" y1="34" x2="618" y2="686" stroke="#dde3ea" stroke-width="1"/><text x="618" y="26" text-anchor="middle" font-size="10" fill="#718096">W36</text><line x1="826" y1="34" x2="826" y2="686" stroke="#dde3ea" stroke-width="1"/><text x="826" y="26" text-anchor="middle" font-size="10" fill="#718096">W52</text><text x="202" y="40" text-anchor="middle" font-size="9.5" fill="#a0aec0">Phase 1 (W1-8)</text><text x="332" y="40" text-anchor="middle" font-size="9.5" fill="#a0aec0">Phase 2 (W9-20)</text><text x="514" y="40" text-anchor="middle" font-size="9.5" fill="#a0aec0">Phase 3 (W21-36)</text><text x="722" y="40" text-anchor="middle" font-size="9.5" fill="#a0aec0">Phase 4 (W37-52)</text><text x="140" y="63" text-anchor="end" font-size="11" font-weight="800" fill="#e53e3e">A1 瞄准</text><text x="6" y="78.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-001</text><rect x="150" y="70.5" width="26" height="10" fill="#e53e3e" rx="2.5" opacity="0.9"/><text x="6" y="93.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-002</text><rect x="176" y="85.5" width="39" height="10" fill="#e53e3e" rx="2.5" opacity="0.9"/><text x="6" y="108.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-003</text><rect x="176" y="100.5" width="13" height="10" fill="#e53e3e" rx="2.5" opacity="0.9"/><text x="140" y="128" text-anchor="end" font-size="11" font-weight="800" fill="#e53e3e">A2 沟通</text><text x="6" y="143.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-004</text><rect x="150" y="135.5" width="26" height="10" fill="#e53e3e" rx="2.5" opacity="0.9"/><text x="6" y="158.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-005</text><rect x="176" y="150.5" width="650" height="10" fill="#e53e3e" rx="2.5" opacity="0.9"/><text x="6" y="173.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-006</text><rect x="462" y="165.5" width="104" height="10" fill="#e53e3e" rx="2.5" opacity="0.9"/><text x="140" y="193" text-anchor="end" font-size="11" font-weight="800" fill="#e53e3e">A3 连接</text><text x="6" y="208.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-007</text><rect x="254" y="200.5" width="546" height="10" fill="#e53e3e" rx="2.5" opacity="0.9"/><text x="6" y="223.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-008</text><rect x="254" y="215.5" width="546" height="10" fill="#e53e3e" rx="2.5" opacity="0.9"/><text x="140" y="243" text-anchor="end" font-size="11" font-weight="800" fill="#e53e3e">A4 分类</text><text x="6" y="258.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-009</text><rect x="215" y="250.5" width="26" height="10" fill="#e53e3e" rx="2.5" opacity="0.9"/><text x="6" y="273.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-010</text><rect x="215" y="265.5" width="39" height="10" fill="#e53e3e" rx="2.5" opacity="0.9"/><text x="140" y="293" text-anchor="end" font-size="11" font-weight="800" fill="#dd6b20">R1 分层</text><text x="6" y="308.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-011</text><rect x="267" y="300.5" width="26" height="10" fill="#dd6b20" rx="2.5" opacity="0.9"/><text x="6" y="323.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-012</text><rect x="293" y="315.5" width="533" height="10" fill="#dd6b20" rx="2.5" opacity="0.9"/><text x="140" y="343" text-anchor="end" font-size="11" font-weight="800" fill="#dd6b20">R2 互动</text><text x="6" y="358.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-013</text><rect x="293" y="350.5" width="533" height="10" fill="#dd6b20" rx="2.5" opacity="0.9"/><text x="6" y="373.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-014</text><rect x="306" y="365.5" width="520" height="10" fill="#dd6b20" rx="2.5" opacity="0.9"/><text x="140" y="393" text-anchor="end" font-size="11" font-weight="800" fill="#dd6b20">R3 成长</text><text x="6" y="408.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-015</text><rect x="254" y="400.5" width="572" height="10" fill="#dd6b20" rx="2.5" opacity="0.9"/><text x="6" y="423.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-016</text><rect x="449" y="415.5" width="377" height="10" fill="#dd6b20" rx="2.5" opacity="0.9"/><text x="140" y="443" text-anchor="end" font-size="11" font-weight="800" fill="#dd6b20">R4 预警</text><text x="6" y="458.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-017</text><rect x="319" y="450.5" width="26" height="10" fill="#dd6b20" rx="2.5" opacity="0.9"/><text x="6" y="473.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-018</text><rect x="345" y="465.5" width="481" height="10" fill="#dd6b20" rx="2.5" opacity="0.9"/><text x="140" y="493" text-anchor="end" font-size="11" font-weight="800" fill="#2b6cb0">C1 择时</text><text x="6" y="508.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-019</text><rect x="267" y="500.5" width="559" height="10" fill="#2b6cb0" rx="2.5" opacity="0.9"/><text x="6" y="523.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-020</text><rect x="280" y="515.5" width="13" height="10" fill="#2b6cb0" rx="2.5" opacity="0.9"/><text x="140" y="543" text-anchor="end" font-size="11" font-weight="800" fill="#2b6cb0">C2 报价</text><text x="6" y="558.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-021</text><rect x="150" y="550.5" width="26" height="10" fill="#2b6cb0" rx="2.5" opacity="0.9"/><text x="6" y="573.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-022</text><rect x="449" y="565.5" width="377" height="10" fill="#2b6cb0" rx="2.5" opacity="0.9"/><text x="140" y="593" text-anchor="end" font-size="11" font-weight="800" fill="#2b6cb0">C3 搭配</text><text x="6" y="608.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-023</text><rect x="202" y="600.5" width="13" height="10" fill="#2b6cb0" rx="2.5" opacity="0.9"/><text x="6" y="623.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-024</text><rect x="449" y="615.5" width="377" height="10" fill="#2b6cb0" rx="2.5" opacity="0.9"/><text x="140" y="643" text-anchor="end" font-size="11" font-weight="800" fill="#2b6cb0">C4 打磨</text><text x="6" y="658.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-025</text><rect x="293" y="650.5" width="533" height="10" fill="#2b6cb0" rx="2.5" opacity="0.9"/><text x="6" y="673.5" font-size="8.5" fill="#4a5568" font-family="ui-monospace,Menlo,monospace">WBS-026</text><rect x="449" y="665.5" width="377" height="10" fill="#2b6cb0" rx="2.5" opacity="0.9"/><line x1="176" y1="75.5" x2="176" y2="90.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="176" cy="90.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="75.5" x2="176" y2="105.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="176" cy="105.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="140.5" x2="176" y2="155.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="176" cy="155.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="140.5" x2="462" y2="170.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="462" cy="170.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="555.5" x2="462" y2="170.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="462" cy="170.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="75.5" x2="254" y2="205.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="254" cy="205.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="566" y1="170.5" x2="254" y2="205.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="254" cy="205.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="140.5" x2="254" y2="220.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="254" cy="220.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="215" y1="90.5" x2="215" y2="255.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="215" cy="255.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="140.5" x2="215" y2="270.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="215" cy="270.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="241" y1="255.5" x2="267" y2="305.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="267" cy="305.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="293" y1="305.5" x2="293" y2="320.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="293" cy="320.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="293" y1="305.5" x2="293" y2="355.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="293" cy="355.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="140.5" x2="306" y2="370.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="306" cy="370.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="800" y1="220.5" x2="306" y2="370.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="306" cy="370.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="140.5" x2="254" y2="405.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="254" cy="405.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="293" y1="305.5" x2="449" y2="420.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="449" cy="420.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="826" y1="320.5" x2="449" y2="420.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="449" cy="420.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="826" y1="405.5" x2="449" y2="420.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="449" cy="420.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="293" y1="305.5" x2="319" y2="455.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="319" cy="455.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="826" y1="320.5" x2="319" y2="455.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="319" cy="455.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="345" y1="455.5" x2="345" y2="470.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="345" cy="470.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="241" y1="255.5" x2="267" y2="505.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="267" cy="505.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="826" y1="505.5" x2="280" y2="520.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="280" cy="520.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="555.5" x2="449" y2="570.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="449" cy="570.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="555.5" x2="202" y2="605.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="202" cy="605.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="215" y1="605.5" x2="449" y2="620.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="449" cy="620.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="241" y1="255.5" x2="293" y2="655.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="293" cy="655.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="826" y1="655.5" x2="449" y2="670.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="449" cy="670.5" r="1.8" fill="#a0aec0" opacity="0.6"/><line x1="176" y1="555.5" x2="449" y2="670.5" stroke="#a0aec0" stroke-width="0.7" opacity="0.45"/><circle cx="449" cy="670.5" r="1.8" fill="#a0aec0" opacity="0.6"/></svg></div>
+    <div class="legend">
+      <span><span class="dot" style="background:#e53e3e"></span> A 获取</span>
+      <span><span class="dot" style="background:#dd6b20"></span> R 留存</span>
+      <span><span class="dot" style="background:#2b6cb0"></span> C 转化</span>
+      <span><span class="dot" style="background:#a0aec0"></span> dependency</span>
+      <span><span class="dot" style="background:#eef2f7;border:1px solid #cbd5e0"></span> Phase band</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="chart-title">Checkpoints (10)</div>
+    <div class="purpose">Purpose: gating milestones across 52 weeks (source: checkpoints.json).</div>
+    <div class="scroll"><table><thead><tr><th>ID</th><th>Week</th><th>Description</th><th>Status</th></tr></thead><tbody><tr><td class="mono">CKP-001</td><td class="num">2</td><td>基础资产交付核验 — ICP画像卡片、RAG知识库、标准化报价方案三项基础资产交付，管理层签字确认</td><td><span class="pstate">pending</span></td></tr><tr><td class="mono">CKP-002</td><td class="num">5</td><td>账户列表与内容启动 — 目标账户列表≥1,000账户 + TAM/SAM/SOM报告完成 + 交叉销售关联规则分析；技术内容矩阵启动首月产出达标</td><td><span class="pstate">pending</span></td></tr><tr><td class="mono">CKP-003</td><td class="num">8</td><td>Phase 1 基础建设验收 — CRM线索评分模型上线 + 官网智能表单&amp;RAG机器人在线 — Phase 1 四项基础设施全部交付</td><td><span class="pstate">pending</span></td></tr><tr><td class="mono">CKP-004</td><td class="num">12</td><td>Phase 2 中期检查 — 首场体验课/私享会策划启动 + 客户分层模型上线 + CRM采购阶段判定可用</td><td><span class="pstate">pending</span></td></tr><tr><td class="mono">CKP-005</td><td class="num">16</td><td>Phase 2 收尾交付 — 企微社群+认证培训+流失预测+首次NPS — Phase 2 全部交付物就绪</td><td><span class="pstate">pending</span></td></tr><tr><td class="mono">CKP-006</td><td class="num">20</td><td>首季度全通道运营复盘 — Q1（Wk1-20）全通道运作至少一轮完成，进行全面数据复盘</td><td><span class="pstate">pending</span></td></tr><tr><td class="mono">CKP-007</td><td class="num">28</td><td>内容资产与商业化交付 — 三份行业白皮书 + 两份POC案例完成；首次折扣效果Uplift分析 + 弃单归因</td><td><span class="pstate">pending</span></td></tr><tr><td class="mono">CKP-008</td><td class="num">36</td><td>年度中程SMART核查 — 年度中对G1/G2/G3三大SMART目标进行达标进度核查，决定下半年战略调整方向</td><td><span class="pstate">pending</span></td></tr><tr><td class="mono">CKP-009</td><td class="num">44</td><td>策略固化决策点 — 挽留实验首轮增量检验 + 推荐策略A/B测试结论 — 决定R4挽留套餐与C3推荐逻辑是否固化为SOP</td><td><span class="pstate">pending</span></td></tr><tr><td class="mono">CKP-010</td><td class="num">52</td><td>年度终期复盘 — 52周完整计划收盘：ROI核算、G1/G2/G3达成度评估、下年度规划建议</td><td><span class="pstate">pending</span></td></tr></tbody></table></div>
+  </div>
+
+  <div class="card">
+    <div class="chart-title">Remaining Gaps</div>
+    <div class="purpose">Purpose: unresolved items blocking execution (source: implementation.json gaps).</div>
+    <ul><li>精铭现有办公协作平台未确认（飞书/企微/钉钉）— 影响 WBS-013 企微社群运营；若用飞书则需API适配</li><li>精铭现有 CRM 系统与历史数据未提供 — 影响 WBS-009 线索评分模型初始权重与训练数据</li><li>KNIME 原厂对代理商使用 Hub 管理后台数据 API 的授权条款 — 影响 WBS-012/016 活跃度监测数据源</li><li>精铭团队技能结构（技术顾问/销售/内容人员具体配置）— 影响 WBS 各节点的 owner 分配准确性</li><li>白皮书/行业案例需要真实 POC 数据支撑（info gaps「缺本地案例」仍存在）— 若无 POC 则 WBS-006 案例包装缺论据</li><li>input.json 成交目标 3-5 案 vs MET-003 目标 2 案不一致 — 本计划以 MET-003 的 2 案为年度底线，3-5 案设为 stretch goal</li><li>精铭中国市场定价策略（代理加价模式）未披露 — WBS-021 报价模块的利润空间基于假设</li><li>年度时间表为相对「第 N 週」，实际启动日期需精铭确认后从第 1 週开始计算</li></ul>
+  </div>
+
+</div>
+
+<footer>Precision Data · KNIME HUB China Marketing — Diamond Dashboard (Master phase ⑥) · extraction layer · generated by dm-prose-master · data layer: run-001/data/dashboard.json</footer>
+</body>
+</html>

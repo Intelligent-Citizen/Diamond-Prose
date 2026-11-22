@@ -1,0 +1,127 @@
+{
+  "stage": "master",
+  "project_id": "precisiondata-20261122",
+  "generated_at": "2026-11-23T01:05:00+08:00",
+  "project": {
+    "company": "精铭科技公司（Precision Data）",
+    "product": "KNIME HUB 中国区代理（低代码数据分析平台）",
+    "target_market": "中国市场",
+    "business_model": "B2B 软件代理／解决方案销售",
+    "annual_budget_cny": 200000,
+    "abc_total_cost_cny": 920000
+  },
+  "diamond_nodes": [
+    {
+      "stage": "information",
+      "name": "信息收集",
+      "status": "fulfilled",
+      "summary": "MECE 五类资料收集完成（自身/市场/竞争/客户/数据），产出 8 条结论声明 CLM-001~008、16 项 MET 指标、SWOT 与三大目标客户段。核心发现：KNIME 开源全栈（ETL→BI→ML→部署）+ 私有化部署，品牌知名度 0%（MET-016），国产 BI 占 65%+ 份额。",
+      "evaluation": "门禁通过（公开信息填补 6/9 缺口，内部信息缺失 3 项未达 blocked 阈值）",
+      "key_conclusions": ["CLM-001 全栈能力", "CLM-005 早期进入者", "CLM-008 差异化=国际品质+私有化+全栈"],
+      "evidence": ["data/information.json", "handoffs/01-information.md"]
+    },
+    {
+      "stage": "insights",
+      "name": "洞察（钻石营销框架）",
+      "status": "fulfilled",
+      "summary": "市场阶段判读为「断层（Chasm）」；四块地基（品牌定位三支柱、4P/4C 按追鲜+断层两阶段、IMC 一个声音 6 触点、新一代 CRM）收敛出价值诉求；ARC 三环节目标与验证标准建立；QBQ 6 条待验证假设。",
+      "evaluation": "门禁通过（IMC 矩阵 6 行 ≥ 4，QBQ 6 条 ≥ 5，4P 覆盖两阶段）",
+      "key_conclusions": ["市场阶段=chasm", "一个声音=国际品质·中国合规·一个平台做到底", "ARC 三环节目标"],
+      "evidence": ["data/insights.json", "handoffs/02-insights.md", "handoffs/imc-guide.md", "handoffs/arc-design.md", "handoffs/crm-strategy.md"]
+    },
+    {
+      "stage": "intention",
+      "name": "意图（可持续 ROI 系统）",
+      "status": "fulfilled",
+      "summary": "LTV 三段估算（制造 86.2 万/金融 92.4 万/政府 106.2 万）；ABC 全成本 92 万（含人力 72 万）；加权 ROI 三情境（悲观 -52.3% / 基准 +87.4% / 乐观 +361.6%）；LTV:CAC 全成本口径仅 1.87:1 低于健康线；SMART 目标 G0~G3。",
+      "evaluation": "门禁通过（batch auto-approve）",
+      "key_conclusions": ["加权 ROI 基准 +87.4%", "LTV:CAC=1.87:1 需提升至 ≥3:1", "ABC 全成本 92 万而非 20 万"],
+      "evidence": ["data/intention.json", "data/roi-scenarios.json", "data/ltv-estimates.json", "handoffs/03-intention.md"]
+    },
+    {
+      "stage": "initiative",
+      "name": "方案（ARC 分解 + WBS 方案树）",
+      "status": "fulfilled",
+      "summary": "ARC 三主轴落地为 12 子任务（A/R/C 各 4）+ 26 个可单独验收工作包（无环依赖）；10 类工具需求 22 候选全部推荐（已验证 22 项）。每条主轴配验收标准与 AI 工具/数据方法。",
+      "evaluation": "门禁通过（batch auto-approve）",
+      "key_conclusions": ["12 子任务全覆盖", "26 工作包无环", "22 工具候选全部推荐"],
+      "evidence": ["data/initiative.json", "data/wbs.json", "data/arc-subtasks.json", "data/tool-recommendations.json", "handoffs/04-initiative.md"]
+    },
+    {
+      "stage": "implementation",
+      "name": "执行计划",
+      "status": "fulfilled",
+      "summary": "26 任务排入 52 周/4 阶段时间表；10 检查点 CKP-001~010；2 关键路径（CP-1 数据链 29 周、CP-2 内容链 32 周）；5 大风险与应对；预算 92 万对齐 ABC 全成本；过程+结果双线 KPI。",
+      "evaluation": "门禁通过（batch auto-approve）",
+      "key_conclusions": ["52 周 4 阶段", "10 检查点", "5 大风险", "预算对齐 92 万"],
+      "evidence": ["data/implementation.json", "data/schedule.json", "data/checkpoints.json", "handoffs/05-implementation.md"]
+    },
+    {
+      "stage": "master",
+      "name": "汇总与仪表板数据层",
+      "status": "fulfilled",
+      "summary": "本阶段：汇总裁剪前五阶段产出为仪表板数据层（dashboard.json）、文件清单（artifact-manifest.json）与总览报告（master.html），并提供各阶段 evaluation 与门禁审批历史。",
+      "evaluation": "本阶段产出",
+      "key_conclusions": ["六阶段全链路 fulfilled", "数据层就绪供后台渲染"],
+      "evidence": ["data/dashboard.json", "data/artifact-manifest.json", "master.html", "handoffs/06-master.md"]
+    }
+  ],
+  "kpi_summary": [
+    {"name": "品牌知名度", "baseline": "0%（MET-016）", "target": "建立市场认知（从 0 起步）", "actual": null, "actual_note": "暫無數據", "category": "outcome"},
+    {"name": "触达人数", "baseline": "0 人", "target": "≥ 500 人（MET-005）", "actual": null, "actual_note": "暫無數據", "category": "outcome"},
+    {"name": "有效线索数", "baseline": "0 条", "target": "≥ 200 条（MET-007）", "actual": null, "actual_note": "暫無數據", "category": "outcome"},
+    {"name": "线索→成交转化率", "baseline": "0%", "target": "5%（MET-002）", "actual": null, "actual_note": "暫無數據", "category": "outcome"},
+    {"name": "单线索成本 CAC", "baseline": "—", "target": "≤ 5,000 CNY（MET-015）", "actual": null, "actual_note": "暫無數據", "category": "outcome"},
+    {"name": "成交案数", "baseline": "0 案", "target": "2 案（MET-003）", "actual": null, "actual_note": "暫無數據", "category": "outcome"},
+    {"name": "年营收", "baseline": "0 CNY", "target": "50 万 CNY（MET-004）", "actual": null, "actual_note": "暫無數據", "category": "outcome"},
+    {"name": "客户流失率", "baseline": "30%（MET-010）", "target": "≤ 20%", "actual": null, "actual_note": "暫無數據", "category": "outcome"},
+    {"name": "复购次数", "baseline": "0 次", "target": "≥ 3 次（MET-011）", "actual": null, "actual_note": "暫無數據", "category": "outcome"},
+    {"name": "加权 ROI", "baseline": "—", "target": "基准情景 +87%", "actual": null, "actual_note": "暫無數據", "category": "outcome"},
+    {"name": "LTV:CAC（ABC 全成本）", "baseline": "1.87:1", "target": "≥ 3:1", "actual": null, "actual_note": "暫無數據（健康线 3:1-5:1）", "category": "outcome"},
+    {"name": "技术内容产量", "baseline": "0 篇", "target": "每周 2-3 篇 → 年 ≥ 120 篇", "actual": null, "actual_note": "暫無數據", "category": "process"},
+    {"name": "行业白皮书/案例", "baseline": "0 份", "target": "年 ≥ 3 份白皮书 + ≥ 2 案例", "actual": null, "actual_note": "暫無數據", "category": "process"},
+    {"name": "认证培训班次", "baseline": "0 班", "target": "每季 1-2 班 → 年 4-8 班", "actual": null, "actual_note": "暫無數據", "category": "process"},
+    {"name": "行业活动/私享会", "baseline": "0 场", "target": "每季 1-2 场 → 年 4-8 场", "actual": null, "actual_note": "暫無數據", "category": "process"}
+  ],
+  "roi_visualization": [
+    {"scenario": "pessimistic", "label": "悲观（1 案）", "roi": -0.523, "revenue_cny": 500000, "cost_cny": 920000, "break_even_months": 24},
+    {"scenario": "baseline", "label": "基准（2 案）", "roi": 0.874, "revenue_cny": 1500000, "cost_cny": 920000, "break_even_months": 7},
+    {"scenario": "optimistic", "label": "乐观（3 案）", "roi": 3.617, "revenue_cny": 3000000, "cost_cny": 920000, "break_even_months": 3}
+  ],
+  "evaluation_summary": [
+    {"stage": "information", "evaluator_outcome": "fulfilled", "subject_outcome": "fulfilled", "gate_status": "approved", "approved_by": "Pai2", "note": "attempt 2（attempt 1 blocked：missing ≥9，已修复 AGENTS.md 用 web_search 补缺）"},
+    {"stage": "insights", "evaluator_outcome": "fulfilled", "subject_outcome": "fulfilled", "gate_status": "approved", "approved_by": "Pai2", "note": "5 项检查全 pass"},
+    {"stage": "intention", "evaluator_outcome": "approved", "subject_outcome": "fulfilled", "gate_status": "approved", "approved_by": "Pai2 (batch auto-approve)", "note": ""},
+    {"stage": "initiative", "evaluator_outcome": "approved", "subject_outcome": "fulfilled", "gate_status": "approved", "approved_by": "Pai2 (batch auto-approve)", "note": ""},
+    {"stage": "implementation", "evaluator_outcome": "approved", "subject_outcome": "fulfilled", "gate_status": "approved", "approved_by": "Pai2 (batch auto-approve)", "note": ""}
+  ],
+  "filters": {
+    "stage": ["information", "insights", "intention", "initiative", "implementation", "master"],
+    "industry": ["制造业", "金融/银行", "政府/公共部门"],
+    "arc_axis": ["A 获取", "R 留存", "C 转化"],
+    "scenario": ["pessimistic", "baseline", "optimistic"],
+    "kpi_category": ["process", "outcome"],
+    "risk_probability": ["high", "medium", "low"]
+  },
+  "gaps_summary": [
+    "精铭科技团队能力结构（技术顾问/销售/内容人员配置）未提供 — 影响 role 分配与人力成本假设（A4）",
+    "精铭中国市场定价策略（代理加价模式）未披露 — 影响 WBS-021 报价模块利润空间",
+    "精铭现有客户清单与销售管道未提供 — 影响 CRM「纳入所有碰触过客户」执行起点",
+    "精铭现有办公协作平台（飞书/企微/钉钉）与 CRM 系统未确认 — 影响工具选型与集成",
+    "KNIME 原厂对代理商 Hub 后台数据 API 授权条款未确认 — 影响活跃度监测与流失预测数据源",
+    "中国本地化 POC 案例为零 — 白皮书/案例包装（WBS-006）与交叉销售（WBS-023）缺可信论据",
+    "各客户段留存率差异（金融 75%/政府 85%）为推论 — 上游仅全段流失率 MET-010=30%",
+    "人力时薪 120 CNY/h、3 FTE 投入、折现率 10%/年 均为假设 — 未取得精铭内部数据",
+    "成交目标口径不一致：input.json 3-5 案 vs MET-003 2 案 — 已按 2 案为底线、3-5 案为 stretch",
+    "年度时间表为相对「第 N 周」— 实际启动日期需精铭确认"
+  ],
+  "next_steps": [
+    "补齐内部信息：团队能力结构、定价策略、现有客户/管道、办公协作平台与 CRM 现状（对应 4 项内部信息缺口）",
+    "确认 KNIME 原厂授权：Hub 后台数据 API、本地化培训授权（对应 R 环节数据源）",
+    "拿下 1-2 个种子客户 POC（优先金融/制造）— 为白皮书/案例包装提供真实数据，跨越断层",
+    "第 1-4 周完成政府/央企采购准入口径访谈 — 验证信创政策对「国际开源+私有化」模式的风险（风险 #2）",
+    "按 CKP-001（第 2 周）启动基础资产：ICP 画像 + RAG 知识库 + 三档标准化报价方案",
+    "建立每月固定复盘机制：仪表板绑到月度复盘会，只做「继续/调整/停止」三个决定",
+    "明确 LTV:CAC 提升路径：从 1.87:1 提升至 ≥3:1（压降流失 + 提高客单价 + 交叉销售）"
+  ]
+}

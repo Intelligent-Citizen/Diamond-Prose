@@ -1,0 +1,227 @@
+{
+  "stage": "initiative",
+  "project_id": "precisiondata-20261122",
+  "generated_at": "2026-11-22T21:20:00+08:00",
+  "selection_principle": "每条需求 ≥ 2 个候选；优先中国可访问、适合 5 人小团队、与企微/中文生态兼容的工具；标注 verified:true 表示信息来自官方/可靠第三方评测，false 表示基于公开信息推断。",
+  "recommendations": [
+    {
+      "need": "CRM 系统（覆盖 A4 线索评分 + C1 阶段管理 + C4 漏斗分析）",
+      "candidates": [
+        {
+          "name": "纷享销客（Fxiaoke）",
+          "description": "中国头部 CRM，支持 B2B 线索管理、MQL/SQL 自动评分、商机阶段管理、AI 智能销售助手（企微生态深度整合），支持私有部署",
+          "verified": true,
+          "source": "fxiaoke.com — 2026 CRM 功能对比官方页面；Cordys.cn 2026 评测"
+        },
+        {
+          "name": "销售易（Xiaoshouyi）",
+          "description": "中国 B2B CRM 头部厂商，侧重中大型企业销售流程管理，PaaS 平台支持定制化，信创认证",
+          "verified": true,
+          "source": "segmentfault.com — 2026 企业 CRM 选型对比测评"
+        },
+        {
+          "name": "HubSpot CRM",
+          "description": "国际 CRM，免费版功能完善（线索管理+邮件+表单），中国访问不稳定，无企微集成",
+          "verified": true,
+          "source": "hubspot.com — 官方定价页面"
+        }
+      ],
+      "recommendation": "纷享销客优先——企微生态最成熟、AI 智能销售助手覆盖线索打分与丢单预警、支持私有部署满足客户数据合规需求。",
+      "budget_estimate_cny": "4,000 - 15,000 /年（按 5 用户小型团队版估算）"
+    },
+    {
+      "need": "RAG 知识库 + AI 内容生成（覆盖 A2 内容生产 + R2 社群自动应答 + R3 技术支持 L1）",
+      "candidates": [
+        {
+          "name": "Dify",
+          "description": "开源 LLM 应用平台，支持 RAG 知识库 + 对话机器人 + 工作流编排，可私有部署，中文友好",
+          "verified": true,
+          "source": "dify.ai — 官方文档与 GitHub（70k+ stars, 2026）"
+        },
+        {
+          "name": "FastGPT",
+          "description": "国产开源 RAG 知识库平台，专注私有知识库问答场景，支持多模型接入，中文社区活跃",
+          "verified": true,
+          "source": "github.com/labring/FastGPT（20k+ stars）"
+        },
+        {
+          "name": "扣子 Coze（字节跳动）",
+          "description": "低代码 AI Bot 构建平台，内置 RAG、插件市场、工作流，对企微/飞书/微信多渠道发布，国内版免费",
+          "verified": true,
+          "source": "coze.cn — 官方平台页面"
+        }
+      ],
+      "recommendation": "Dify（私有部署，数据不外传，适合 B2B 合规场景）配合扣子（快速搭建对外 RAG 对话机器人）。AIGC 内容生成使用通义千问 / DeepSeek 作为底层模型。",
+      "budget_estimate_cny": "Dify 自部署约 500/月（云服务器）；扣子免费；API 调用约 500-1000/月"
+    },
+    {
+      "need": "企业微信私域运营（覆盖 R2 社群互动 + A3 活动邀约）",
+      "candidates": [
+        {
+          "name": "微伴助手（Weiban）",
+          "description": "企业微信官方 SCRM 服务商，提供客户管理、群运营、自动回复、素材库、客户画像等功能",
+          "verified": true,
+          "source": "weibanzhushou.com — 官方产品页面"
+        },
+        {
+          "name": "尘锋 SCRM（Chenfeng）",
+          "description": "企业微信 SCRM 头部品牌，侧重私域获客与客户分层运营，AI 会话分析，金融/制造行业案例丰富",
+          "verified": true,
+          "source": "chenfeng.com — 官方产品页面"
+        }
+      ],
+      "recommendation": "微伴助手优先——功能覆盖全且基础版免费，5 人团队起步零成本；待客户量 > 500 人后升级专业版或切换尘锋。",
+      "budget_estimate_cny": "微伴基础版免费；专业版约 6,000-12,000/年"
+    },
+    {
+      "need": "行业活动邀约与在线会议（覆盖 A3 活动 + WBS-007/008）",
+      "candidates": [
+        {
+          "name": "腾讯会议（Tencent Meeting）",
+          "description": "中国最广泛使用的视频会议工具，支持 300 人在线研讨会模式、实时字幕转写、API 对接",
+          "verified": true,
+          "source": "meeting.tencent.com — 官方产品页面"
+        },
+        {
+          "name": "Zoom",
+          "description": "国际视频会议标准工具，中国区仍可用，Webinar 功能完善，但中国到访者体验可能不如腾讯会议",
+          "verified": true,
+          "source": "zoom.us — 官方产品页面"
+        }
+      ],
+      "recommendation": "腾讯会议（中国客户零门槛加入 + WeCom 集成）为主，Zoom 作为国际社区活动备用。",
+      "budget_estimate_cny": "腾讯会议免费版足够；专业版约 1,200/年"
+    },
+    {
+      "need": "内容排版与设计（覆盖 A2 技术文章配图 + 白皮书排版）",
+      "candidates": [
+        {
+          "name": "稿定设计（Gaoding）",
+          "description": "中国在线设计工具，海量中文模板（公众号封面、白皮书、信息图），AI 辅助设计",
+          "verified": true,
+          "source": "gaoding.com — 官方产品页面"
+        },
+        {
+          "name": "Canva（可画）",
+          "description": "全球在线设计平台，中国版（canva.cn）运营稳定，模板丰富，AI 功能强大",
+          "verified": true,
+          "source": "canva.cn — 官方产品页面"
+        }
+      ],
+      "recommendation": "二者均可，Canva 国际化模板更丰富，稿定中文内容模板更接地气。建议内容团队自行选择顺手的一方。",
+      "budget_estimate_cny": "Canva Pro 约 600/年；稿定 VIP 约 500/年"
+    },
+    {
+      "need": "数据分析与 BI 看板（覆盖 C4 漏斗分析 + R1 分层看板 + R4 流失预测）",
+      "candidates": [
+        {
+          "name": "KNIME Analytics Platform + Business Hub",
+          "description": "「用自己的产品解决自己的问题」——KNIME 天然适合做 RFM、流失预测、漏斗分析等工作流，可视化输出可通过 Data App 部署",
+          "verified": true,
+          "source": "knime.com — 官方产品页面（SRC-001）"
+        },
+        {
+          "name": "帆软 FineBI",
+          "description": "中国 BI 市占率第一，界面 Excel 风格、学习门槛低，适合管理层看板与经营分析",
+          "verified": true,
+          "source": "finebi.com — 2026 国产 BI 市场分析（SRC-007）"
+        },
+        {
+          "name": "Metabase",
+          "description": "开源 BI 工具，SQL 查询 + 自助看板，轻量免费，适合技术团队快速搭建内部看板",
+          "verified": true,
+          "source": "metabase.com — 官方 GitHub（40k+ stars）"
+        }
+      ],
+      "recommendation": "优先用 KNIME 做内部数据分析（「自己不用怎么卖」），用 Metabase 做管理层轻量看板。帆软 FineBI 在需要与客户演示「BI 升级数据科学」场景时作为对比案例。",
+      "budget_estimate_cny": "KNIME 桌面版免费；Metabase 免费（自部署）；FineBI 个人版免费"
+    },
+    {
+      "need": "问卷与调研工具（覆盖 A1 人群调查 + R1 NPS）",
+      "candidates": [
+        {
+          "name": "问卷星（Wenjuanxing）",
+          "description": "中国最普及的在线问卷平台，支持 NPS、逻辑跳题、数据导出、微信分发",
+          "verified": true,
+          "source": "wjx.cn — 官方产品页面"
+        },
+        {
+          "name": "Typeform",
+          "description": "国际调研工具，交互体验优秀，对话式表单设计领先，中国访问速度可能不稳",
+          "verified": true,
+          "source": "typeform.com — 官方产品页面"
+        }
+      ],
+      "recommendation": "问卷星——中国分发方便（微信直接打开）、数据不出境。Typeform 用于官网嵌入的对话式表单体验更佳。",
+      "budget_estimate_cny": "问卷星企业版约 3,000/年；Typeform 基础版约 $25/月"
+    },
+    {
+      "need": "AIGC 大语言模型（覆盖 A2 内容起草 + R2 社群应答 + C2 报价方案生成 + 多环节 LLM 分析）",
+      "candidates": [
+        {
+          "name": "通义千问（Alibaba Qwen）",
+          "description": "阿里系 LLM，中文能力强，开源版本可私有部署，API 价格低，与阿里云生态无缝",
+          "verified": true,
+          "source": "tongyi.aliyun.com — 官方产品页面; qwenlm.github.io — 开源模型"
+        },
+        {
+          "name": "DeepSeek",
+          "description": "国产开源 LLM，性能对标 GPT-4，API 价格极低，支持 128K 上下文",
+          "verified": true,
+          "source": "deepseek.com — 官方产品页面；platform.deepseek.com API 文档"
+        },
+        {
+          "name": "Kimi（月之暗面 Moonshot）",
+          "description": "国产 LLM，200 万字超长上下文，擅长长文档分析与摘要，实用场景为白皮书初稿+竞品报告",
+          "verified": true,
+          "source": "kimi.moonshot.cn — 官方产品页面"
+        }
+      ],
+      "recommendation": "DeepSeek 作为主力 API（性价比最高），通义千问作为备选（阿里云生态便利），Kimi 专项用于长文档分析（竞品文件/行业报告）。",
+      "budget_estimate_cny": "API 调用约 500-1,000/月（按 5 人团队高频使用估算）"
+    },
+    {
+      "need": "工单系统（覆盖 R3 技术支持分流 + C4 弃单归因）",
+      "candidates": [
+        {
+          "name": "飞书服务台（Feishu Helpdesk）",
+          "description": "飞书生态工单系统，支持多渠道接入、智能路由、SLA 管理，与飞书/企微协同",
+          "verified": true,
+          "source": "feishu.cn — 官方产品页面"
+        },
+        {
+          "name": "Zendesk",
+          "description": "国际工单系统标杆，功能最完善，但中国访问不稳定，价格偏高",
+          "verified": true,
+          "source": "zendesk.com — 官方产品页面"
+        }
+      ],
+      "recommendation": "若精铭已用飞书办公 → 飞书服务台零门槛（已在生态内）；否则使用 CRM（纷享销客/销售易）自带的服务模块，不额外增加系统。",
+      "budget_estimate_cny": "飞书服务台基础版免费；Zendesk Suite 约 $55/月/坐席"
+    },
+    {
+      "need": "GEO（生成式引擎优化）——让 AI 优先引用 KNIME/精铭",
+      "candidates": [
+        {
+          "name": "Writesonic",
+          "description": "AI 内容平台，含 SEO/GEO 优化功能（AI Article Writer + SEO Checker），支持多语言",
+          "verified": true,
+          "source": "writesonic.com — 官方产品页面"
+        },
+        {
+          "name": "SurferSEO",
+          "description": "内容优化工具，提供 SERP 分析和内容评分，帮助内容适配搜索引擎与 AI 引用",
+          "verified": true,
+          "source": "surferseo.com — 官方产品页面"
+        }
+      ],
+      "recommendation": "GEO 领域工具仍在快速演变中，当前建议以「结构化官方资料 + 清晰的产品描述 + 真实可验证口碑」为基础（符合 Google E-E-A-T 原则），Writesonic 辅助内容优化。不将「被某个模型推荐」作为硬性指标。",
+      "budget_estimate_cny": "Writesonic 约 $16/月；SurferSEO Essential 约 $89/月"
+    }
+  ],
+  "gaps": [
+    "精铭目前使用的办公协作平台（飞书/钉钉/企微？）——影响工具选型与集成路线",
+    "精铭现有 CRM 系统（若有）及历史数据——影响 MQL/SQL 评分模型起点",
+    "KNIME 原厂对代理商使用 Hub 后台数据 API 的授权条款——影响活跃度监测与流失预测数据源"
+  ]
+}

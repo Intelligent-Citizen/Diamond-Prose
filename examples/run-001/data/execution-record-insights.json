@@ -1,0 +1,38 @@
+{
+  "stage": "insights",
+  "project_id": "precisiondata-20261122",
+  "run_id": "run-001",
+  "conversation_id": "precisiondata-20261122-run-001",
+  "agent_id": "dm-prose-insights",
+  "attempt": 1,
+  "max_attempts": 3,
+  "launched_at": "2026-11-23T00:02:00+08:00",
+  "completed_at": "2026-11-23T00:05:00+08:00",
+  "fulfillment": "fulfilled",
+  "stop_policy": "completed",
+  "outputs": [
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/insights.html",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/data/insights.json",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/handoffs/02-insights.md",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/handoffs/imc-guide.md",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/handoffs/arc-design.md",
+    "/Volumes/2ndHOME/temp/precisiondata-20261122/run-001/handoffs/crm-strategy.md"
+  ],
+  "evaluation": {
+    "evaluator_outcome": "pending",
+    "subject_outcome": "fulfilled"
+  },
+  "key_results": {
+    "market_stage": "chasm",
+    "imc_matrix_rows": 6,
+    "qbq_count": 6,
+    "arc_components": ["acquisition", "retention", "conversion"]
+  },
+  "gaps": [
+    "精铭团队能力结构",
+    "精铭中国市场定价策略",
+    "精铭现有客户/销售管道",
+    "KNIME Hub 中国 POC 效果与反馈",
+    "目标客户报表→预测真实预算与采购意愿"
+  ]
+}

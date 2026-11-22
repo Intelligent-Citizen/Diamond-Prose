@@ -1,0 +1,59 @@
+{
+  "stage": "initiative",
+  "project_id": "precisiondata-20261122",
+  "generated_at": "2026-11-22T21:20:00+08:00",
+  "arc_axes": {
+    "acquisition": {
+      "focus": "以免费桌面版 + 技术内容矩阵 + 开源社群获取有效线索。总目标：触达 500 人、有效线索 200 条、CAC ≤ 5,000 CNY（MET-005/007/015）。优先通过知乎/CSDN/技术博客建立 KNIME 的技术品牌认知，以白皮书和行业案例作为高价值线索的钩子。",
+      "verification": "官网访问量（GA4/百度统计）、免费版下载量、白皮书下载量、有效线索数（MQL→SQL）、单线索成本（CAC）——按月追踪，季度复盘。A/B 测试「技术教程内容 vs 行业方案内容」的线索转化率差异。",
+      "subtasks": ["ARC-A1 瞄准", "ARC-A2 沟通", "ARC-A3 连接", "ARC-A4 分类"]
+    },
+    "retention": {
+      "focus": "通过认证培训体系 + 分级客户成功 + 流失预警机制维护信任关系。总目标：流失率从 30% 降至 ≤ 20%、复购 ≥ 3 次（MET-010/011）。政府客户因合约锁定与信创持续性，预计留存率最高（85%），应为最高优先级投入客户段；制造业留存率基准 70% 最低，需在认证培训与技术支持上针对性加码。",
+      "verification": "Hub 活跃度（登录频次/工作流运行次数）、NPS 年度调查、认证培训参与率与通过率、续费率与增购率——按月分行业追踪。分层看「是否高价值客户确实留存更好」。",
+      "subtasks": ["ARC-R1 分层", "ARC-R2 互动", "ARC-R3 成长", "ARC-R4 预警"]
+    },
+    "conversion": {
+      "focus": "沿 POC → 技术评估 → 商务谈判 → 签约路径，按行业客户类型差异化推进。总目标：年成交 2 案、营收 50 万 CNY（MET-003/004）、POC→签约转化率 5%（MET-002）。政府客户因预算周期性（年报批制），择时窗口需精确到月份；制造业 POC 需突出 ROI 量化（预测性维护/质量提升可节省的金额）。",
+      "verification": "POC 数 → 技术评估通过数 → 商务谈判数 → 签约数（分段转化率）、客单价、销售周期——按月追踪。折扣效果用 Uplift 模型评估增量，弃单原因逐月分析并回流至 A2 内容与 C2 报价。",
+      "subtasks": ["ARC-C1 择时", "ARC-C2 报价", "ARC-C3 搭配", "ARC-C4 打磨"]
+    }
+  },
+  "subtask_summary": {
+    "total": 12,
+    "by_arc": {
+      "A 获取": 4,
+      "R 留存": 4,
+      "C 转化": 4
+    },
+    "all_covered": true
+  },
+  "wbs_summary": {
+    "total_work_packages": 26,
+    "by_arc": {
+      "A 获取": 10,
+      "R 留存": 8,
+      "C 转化": 8
+    },
+    "no_cycles": true,
+    "all_leaves_have_owner_and_deliverable": true
+  },
+  "tool_coverage": {
+    "total_needs": 10,
+    "total_candidates": 22,
+    "verified_count": 22,
+    "recommendations_provided": true
+  },
+  "alignment_with_upstream": {
+    "information": "已对齐：company/product/market/competition/customers/swot 全部嵌入子任务设计（如 A1 引用了 information.json 三大目标客户段，A2 引用 KNIME 产品特性作为内容素材）",
+    "insights": "已对齐：市场阶段=断层指导了 Place 策略（少数试点而非广撒网）、IMC「一个声音」指导了 A2/A3 全部消息设计、ARC 三环节目标直接对应 initiative.json arc_axes",
+    "intention": "已对齐：SMART 目标 G1/G2/G3 对应 A/R/C 三主轴验证标准、ABC 全成本 92 万约束了 WBS 资源规划（每节点标注人力预算）、LTV 估算指导了 R1 分层优先级（政府 > 金融 > 制造）、ROI 基准 +87% 目标指导 C 环节折扣控制"
+  },
+  "gaps": [
+    "精铭现有办公协作平台未确认（飞书/企微/钉钉）——影响工具选型与集成路线",
+    "精铭现有 CRM 系统与历史数据未提供——影响线索评分模型与漏斗分析的起点",
+    "KNIME 原厂对代理商使用 Hub 管理后台数据 API 的授权条款——影响 R 环节活跃度监测的数据源",
+    "精铭团队的技能结构（技术顾问/销售/内容人员具体配置）——影响 WBS 各节点的 owner_role 分配",
+    "白皮书/行业案例需要真实 POC 数据支撑（info gaps A4「缺本地案例」仍存在）——若无 POC，C3 搭配推荐缺论据"
+  ]
+}

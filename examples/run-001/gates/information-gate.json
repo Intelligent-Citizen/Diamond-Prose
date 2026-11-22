@@ -1,0 +1,12 @@
+{
+  "stage": "information",
+  "project_id": "precisiondata-20261122",
+  "run_id": "run-001",
+  "status": "approved",
+  "approved_by": "Pai2",
+  "approved_at": "2026-11-23T00:02:00+08:00",
+  "evaluation": {
+    "evaluator_outcome": "fulfilled",
+    "checks": { "completeness": "pass", "evidence_grounding": "pass", "schema_validity": "pass", "id_consistency": "pass", "no_fabrication": "pass" }
+  }
+}

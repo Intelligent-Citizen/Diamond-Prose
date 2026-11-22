@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# 編輯器 / 日誌
+*.log
+.idea/
+.vscode/
+
+# 敏感檔案（勿提交任何憑證）
+*.key
+*.pem
+.env
+secrets/

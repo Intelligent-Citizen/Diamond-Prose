@@ -1,0 +1,11 @@
+{
+  "stage": "intention",
+  "project_id": "precisiondata-20261122",
+  "run_id": "run-001",
+  "conversation_id": "precisiondata-20261122-run-001",
+  "attempt": 1,
+  "max_attempts": 3,
+  "launched_at": "2026-11-23T00:33:00+08:00",
+  "agent_id": "dm-prose-intention",
+  "status": "launched"
+}
